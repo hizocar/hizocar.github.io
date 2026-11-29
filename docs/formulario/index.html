@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reserva de presentaciones</title>
+<meta name="description" content="Elige el horario de la presentación de tu grupo: Analítica para los Negocios I y II, y EGEI.">
+<link rel="icon" href="/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f4ef; --surface: #ffffff; --ink: #1d1b18; --muted: #6b665d; --line: #e3ded4;
+    --accent: #b8501f; --accent-ink: #ffffff; --accent-soft: #f6e4d9;
+    --ok: #1f7a4d; --ok-soft: #e1f2e8; --err: #a12a2a; --err-soft: #f8e2e2;
+    --slot-off: #efece6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #161513; --surface: #1f1e1b; --ink: #f1eee8; --muted: #a39d92; --line: #34312c;
+      --accent: #e0773f; --accent-ink: #1a0f08; --accent-soft: #3a261b;
+      --ok: #5cc28f; --ok-soft: #173326; --err: #ef8a8a; --err-soft: #3a1c1c; --slot-off: #26241f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 Inter, system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); margin: 0 0 22px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; padding: 0; list-style: none; }
+  .facts li { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 0.85rem; }
+  form { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .field { margin: 0 0 18px; }
+  label, legend { display: block; font-weight: 600; margin: 0 0 6px; font-size: 0.95rem; }
+  .hint { font-weight: 400; color: var(--muted); font-size: 0.82rem; }
+  select, input[type=text], input[type=email] {
+    width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--bg); color: var(--ink); font: inherit;
+  }
+  select:focus, input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  fieldset { border: 0; margin: 0 0 18px; padding: 0; min-width: 0; }
+  .day { margin: 0 0 14px; }
+  .day h3 { font-size: 0.9rem; margin: 0 0 8px; color: var(--muted); font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+  .slot { position: relative; }
+  .slot input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+  .slot span {
+    display: block; text-align: center; padding: 9px 4px; border: 1px solid var(--line); border-radius: 10px;
+    font-variant-numeric: tabular-nums; font-weight: 500; font-size: 0.92rem; background: var(--bg);
+  }
+  .slot input:hover + span { border-color: var(--accent); }
+  .slot input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .slot input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .slot input:disabled { cursor: not-allowed; }
+  .slot input:disabled + span { background: var(--slot-off); color: var(--muted); text-decoration: line-through; border-color: transparent; }
+  .legend { font-size: 0.8rem; color: var(--muted); margin: 4px 0 14px; }
+  button[type=submit] {
+    width: 100%; padding: 13px; border: 0; border-radius: 12px; background: var(--accent); color: var(--accent-ink);
+    font: 600 1rem Inter, system-ui, sans-serif; cursor: pointer;
+  }
+  button[type=submit]:disabled { opacity: 0.6; cursor: progress; }
+  .msg { margin: 16px 0 0; padding: 12px 14px; border-radius: 10px; font-size: 0.95rem; }
+  .msg[hidden] { display: none; }
+  .msg.ok { background: var(--ok-soft); color: var(--ok); }
+  .msg.err { background: var(--err-soft); color: var(--err); }
+  .msg a { color: inherit; font-weight: 600; }
+  .loading { color: var(--muted); font-size: 0.9rem; }
+  .hp { position: absolute; left: -9999px; }
+  footer { color: var(--muted); font-size: 0.82rem; margin-top: 22px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Reserva de presentaciones</h1>
+  <p class="lead">Elige el horario de la presentación final de tu grupo. Todas las presentaciones son por Google Meet, con un mismo link para todos.</p>
+  <ul class="facts">
+    <li>10 min de presentación + 5 de preguntas</li>
+    <li>Lunes 30 nov a jueves 3 dic</li>
+    <li>Hora de Chile</li>
+  </ul>
+
+  <form id="booking" novalidate>
+    <div class="field">
+      <label for="subject">Asignatura</label>
+      <select id="subject" name="subject" required>
+        <option value="">Elige…</option>
+        <option value="Analítica para los Negocios I">Analítica para los Negocios I</option>
+        <option value="Analítica para los Negocios II">Analítica para los Negocios II</option>
+        <option value="EGEI">EGEI</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="group">Nombre del grupo</label>
+      <input id="group" name="group" type="text" maxlength="60" required autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="email">Correo de contacto <span class="hint">· aquí llega la confirmación con el link de Meet</span></label>
+      <input id="email" name="email" type="email" maxlength="120" required autocomplete="email">
+    </div>
+    <fieldset>
+      <legend>Horario</legend>
+      <p class="legend">Los horarios tachados ya están tomados.</p>
+      <div id="slots"><p class="loading">Cargando horarios…</p></div>
+    </fieldset>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Reservar horario</button>
+    <p id="msg" class="msg" role="status" aria-live="polite" hidden></p>
+  </form>
+
+  <footer>¿Necesitas cambiar tu horario? Escribe a <a href="mailto:hizocar@gmail.com">hizocar@gmail.com</a>.</footer>
+</main>
+
+<script>
+(function () {
+  // URL /exec de la aplicación web de Apps Script (formulario-backend/Code.gs).
+  const ENDPOINT = "";
+
+  const form = document.getElementById("booking");
+  const box = document.getElementById("slots");
+  const msg = document.getElementById("msg");
+  const btn = form.querySelector("button[type=submit]");
+  const DAY = new Intl.DateTimeFormat("es-CL", { weekday: "long", day: "numeric", month: "long", timeZone: "America/Santiago" });
+  const HM = new Intl.DateTimeFormat("es-CL", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "America/Santiago" });
+
+  function say(text, kind, html) {
+    msg.hidden = false;
+    msg.className = "msg " + kind;
+    if (html) msg.innerHTML = html; else msg.textContent = text;
+  }
+
+  function render(slots) {
+    const days = new Map();
+    slots.forEach((s) => {
+      const d = new Date(s.start);
+      const key = DAY.format(d);
+      if (!days.has(key)) days.set(key, []);
+      days.get(key).push({ ...s, label: HM.format(d) });
+    });
+    box.innerHTML = "";
+    let free = 0;
+    days.forEach((list, day) => {
+      const sec = document.createElement("div");
+      sec.className = "day";
+      const h = document.createElement("h3");
+      h.textContent = day.charAt(0).toUpperCase() + day.slice(1);
+      const grid = document.createElement("div");
+      grid.className = "grid";
+      list.forEach((s) => {
+        const lab = document.createElement("label");
+        lab.className = "slot";
+        const input = document.createElement("input");
+        input.type = "radio";
+        input.name = "slot";
+        input.value = s.id;
+        input.disabled = s.status !== "free";
+        input.setAttribute("aria-label", `${day}, ${s.label}${s.status === "free" ? "" : " (no disponible)"}`);
+        const span = document.createElement("span");
+        span.textContent = s.label;
+        lab.append(input, span);
+        grid.append(lab);
+        if (s.status === "free") free++;
+      });
+      sec.append(h, grid);
+      box.append(sec);
+    });
+    if (!free) box.insertAdjacentHTML("beforeend", '<p class="loading">No quedan horarios libres. Escribe a hizocar@gmail.com.</p>');
+  }
+
+  async function load() {
+    if (!ENDPOINT) {
+      box.innerHTML = '<p class="loading">El formulario se abrirá en unos minutos.</p>';
+      btn.disabled = true;
+      return;
+    }
+    try {
+      const res = await fetch(ENDPOINT, { cache: "no-store" });
+      const data = await res.json();
+      if (!data.ok) throw new Error(data.error || "Error");
+      render(data.slots);
+    } catch (e) {
+      box.innerHTML = '<p class="loading">No se pudieron cargar los horarios. Recarga la página en un momento.</p>';
+    }
+  }
+
+  form.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const f = new FormData(form);
+    const data = Object.fromEntries(f.entries());
+    if (!data.subject) return say("Elige la asignatura.", "err");
+    if (!data.group || !data.group.trim()) return say("Escribe el nombre del grupo.", "err");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email || "")) return say("Escribe un correo válido.", "err");
+    if (!data.slot) return say("Elige un horario.", "err");
+    btn.disabled = true;
+    btn.textContent = "Reservando…";
+    try {
+      // text/plain mantiene la petición como "simple", que Apps Script acepta desde otro dominio.
+      const res = await fetch(ENDPOINT, { method: "POST", body: JSON.stringify(data) });
+      const out = await res.json();
+      if (!out.ok) throw new Error(out.error);
+      const safe = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+      say("", "ok", `<strong>${safe(out.message)}</strong><br>Link de Meet: <a href="${safe(out.meet)}" target="_blank" rel="noopener">${safe(out.meet)}</a><br>También te lo enviamos a ${safe(data.email)}.`);
+      form.reset();
+    } catch (e) {
+      say(e.message || "No se pudo reservar. Intenta de nuevo.", "err");
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "Reservar horario";
+      load();
+    }
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>

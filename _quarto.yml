@@ -5,6 +5,7 @@ project:
     - assets/
     - images/
     - vibe_coding_mba/assets/
+    - formulario/
 
 website:
   title: "Sebastián Azócar"
