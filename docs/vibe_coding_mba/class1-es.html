@@ -158,15 +158,18 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#modo-plan-y-permisos" id="toc-modo-plan-y-permisos" class="nav-link" data-scroll-target="#modo-plan-y-permisos">Modo plan y permisos</a></li>
   </ul></li>
   <li><a href="#lab" id="toc-lab" class="nav-link" data-scroll-target="#lab">4 · Laboratorio 1: tu web</a></li>
-  <li><a href="#skills" id="toc-skills" class="nav-link" data-scroll-target="#skills">5 · Skills y memoria</a>
+  <li><a href="#skills" id="toc-skills" class="nav-link" data-scroll-target="#skills">5 · Tu skill y la memoria del proyecto</a>
   <ul class="collapse">
-  <li><a href="#skills-manuales-que-claude-abre-cuando-el-trabajo-los-necesita" id="toc-skills-manuales-que-claude-abre-cuando-el-trabajo-los-necesita" class="nav-link" data-scroll-target="#skills-manuales-que-claude-abre-cuando-el-trabajo-los-necesita">Skills: manuales que Claude abre cuando el trabajo los necesita</a></li>
-  <li><a href="#claude.md-la-memoria-del-proyecto" id="toc-claude.md-la-memoria-del-proyecto" class="nav-link" data-scroll-target="#claude.md-la-memoria-del-proyecto">CLAUDE.md: la memoria del proyecto</a></li>
+  <li><a href="#una-skill-un-manual-que-claude-abre-cuando-el-trabajo-lo-necesita" id="toc-una-skill-un-manual-que-claude-abre-cuando-el-trabajo-lo-necesita" class="nav-link" data-scroll-target="#una-skill-un-manual-que-claude-abre-cuando-el-trabajo-lo-necesita">Una skill: un manual que Claude abre cuando el trabajo lo necesita</a></li>
+  <li><a href="#claude.md-la-memoria-del-proyecto-10-min" id="toc-claude.md-la-memoria-del-proyecto-10-min" class="nav-link" data-scroll-target="#claude.md-la-memoria-del-proyecto-10-min">CLAUDE.md: la memoria del proyecto (10 min)</a></li>
   </ul></li>
-  <li><a href="#publish" id="toc-publish" class="nav-link" data-scroll-target="#publish">6 · Publicar</a></li>
+  <li><a href="#publish" id="toc-publish" class="nav-link" data-scroll-target="#publish">6 · Publicar, todos juntos</a>
+  <ul class="collapse">
+  <li><a href="#tres-movimientos-tres-palabras" id="toc-tres-movimientos-tres-palabras" class="nav-link" data-scroll-target="#tres-movimientos-tres-palabras">Tres movimientos, tres palabras</a></li>
+  <li><a href="#paso-a-paso-todos-juntos-75-min" id="toc-paso-a-paso-todos-juntos-75-min" class="nav-link" data-scroll-target="#paso-a-paso-todos-juntos-75-min">Paso a paso, todos juntos (75 min)</a></li>
+  </ul></li>
   <li><a href="#deck" id="toc-deck" class="nav-link" data-scroll-target="#deck">7 · Una presentación HTML en cinco minutos</a></li>
-  <li><a href="#own-skill" id="toc-own-skill" class="nav-link" data-scroll-target="#own-skill">8 · Tu propia skill: my-brand</a></li>
-  <li><a href="#close" id="toc-close" class="nav-link" data-scroll-target="#close">9 · Pitches y lo que viene</a></li>
+  <li><a href="#close" id="toc-close" class="nav-link" data-scroll-target="#close">8 · Pitches y lo que viene</a></li>
   <li><a href="#cuando-algo-sale-mal" id="toc-cuando-algo-sale-mal" class="nav-link" data-scroll-target="#cuando-algo-sale-mal">Cuando algo sale mal</a></li>
   <li><a href="#comandos-que-vas-a-usar" id="toc-comandos-que-vas-a-usar" class="nav-link" data-scroll-target="#comandos-que-vas-a-usar">Comandos que vas a usar</a></li>
   <li><a href="#checklist-de-hoy" id="toc-checklist-de-hoy" class="nav-link" data-scroll-target="#checklist-de-hoy">Checklist de hoy</a></li>
@@ -200,7 +203,7 @@ ul.task-list li input[type="checkbox"] {
 <span>Construyes: tu propia web, publicada en Vercel</span>
 <span>Hito: brief M1, entrega el domingo 13 de diciembre</span>
 </div>
-<div class="vc-daybar" data-start="08:00" data-current="Clase 1" data-blocks="Clase 1 · bienvenida, revisión de instalación, cómo funciona:120|Café:15|Clase 1 · laboratorio: tu web, luego skills:120|Café:15|Clase 1 · publicar, presentación HTML, tu skill, pitch:120"></div>
+<div class="vc-daybar" data-start="08:00" data-current="Clase 1" data-blocks="Clase 1 · bienvenida, revisión de instalación, cómo funciona:120|Café:15|Clase 1 · laboratorio: tu web, luego tu skill:120|Café:15|Clase 1 · publicar juntos, presentación HTML, pitch:120"></div>
 <p>Un taller sobre <strong>tu propia idea</strong>: cada concepto en pocos minutos y luego lo haces de verdad en Claude Code. Antes de la clase solo necesitas <a href="setup-es.html">la guía de instalación</a>.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="Cómo usar esta página">
 <div class="callout-header d-flex align-content-center">
@@ -215,7 +218,7 @@ Cómo usar esta página
 <ul>
 <li>Tenla abierta junto a VS Code y sigue las partes en orden.</li>
 <li>Un recuadro con el título <strong>Tú, a Claude</strong> es un prompt (la instrucción que le escribes): cópialo, reemplaza lo que está entre [corchetes] y pégalo.</li>
-<li>Las <a href="slides/day1-es.html">diapositivas que se proyectan</a> son un solo archivo HTML, como el que harás a las 13:15.</li>
+<li>Las <a href="slides/day1-es.html">diapositivas que se proyectan</a> son un solo archivo HTML, como el que harás a las 13:45.</li>
 <li><strong>Dos reglas.</strong> Nada de contraseñas, llaves ni datos personales de otras personas en Claude. Ninguna afirmación en tu web que no puedas defender.</li>
 </ul>
 </div>
@@ -251,16 +254,15 @@ Cómo usar esta página
 <h2 class="anchored" data-anchor-id="el-día">El día</h2>
 <ol class="vc-route">
 <li><span class="vc-route-h">08:00 · 20 min</span><a class="vc-route-a" href="#demo"><span class="vc-route-n">1</span><span class="vc-route-t">Demostración en vivo: una página desde cero hasta una dirección pública</span><span class="vc-route-l">mira el orden de los pasos</span></a></li>
-<li><span class="vc-route-h">08:20 · 40 min</span><a class="vc-route-a" href="#setup-check"><span class="vc-route-n">2</span><span class="vc-route-t">Revisión de instalación: las cinco pruebas pasan en tu notebook</span><span class="vc-route-l">los vecinos se ayudan</span></a></li>
+<li><span class="vc-route-h">08:20 · 40 min</span><a class="vc-route-a" href="#setup-check"><span class="vc-route-n">2</span><span class="vc-route-t">Revisión de instalación: el verificador muestra ✓ y el ensayo general está hecho</span><span class="vc-route-l">los vecinos se ayudan</span></a></li>
 <li><span class="vc-route-h">09:00 · 60 min</span><a class="vc-route-a" href="#how"><span class="vc-route-n">3</span><span class="vc-route-t">Cómo funciona, con tres pruebas cortas</span><span class="vc-route-l">modelo, tokens, contexto, agente, modo plan, permisos</span></a></li>
 <li class="is-break"><span class="vc-route-h">10:00 · 15 min</span><span class="vc-route-t">Café</span></li>
-<li><span class="vc-route-h">10:15 · 75 min</span><a class="vc-route-a" href="#lab"><span class="vc-route-n">4</span><span class="vc-route-t">Laboratorio 1: tu web, en tu notebook</span><span class="vc-route-l">brief, plan, construir, probar, un cambio, volver atrás</span></a></li>
-<li><span class="vc-route-h">11:30 · 45 min</span><a class="vc-route-a" href="#skills"><span class="vc-route-n">5</span><span class="vc-route-t">Skills y memoria</span><span class="vc-route-l">un plugin, un rediseño, CLAUDE.md</span></a></li>
+<li><span class="vc-route-h">10:15 · 75 min</span><a class="vc-route-a" href="#lab"><span class="vc-route-n">4</span><span class="vc-route-t">Laboratorio 1: tu web, en tu notebook</span><span class="vc-route-l">brief, plan, construir, probar, un cambio, volver atrás, guardar una versión</span></a></li>
+<li><span class="vc-route-h">11:30 · 45 min</span><a class="vc-route-a" href="#skills"><span class="vc-route-n">5</span><span class="vc-route-t">Tu skill y la memoria del proyecto</span><span class="vc-route-l">my-brand, un rediseño que la usa, CLAUDE.md</span></a></li>
 <li class="is-break"><span class="vc-route-h">12:15 · 15 min</span><span class="vc-route-t">Café</span></li>
-<li><span class="vc-route-h">12:30 · 45 min</span><a class="vc-route-a" href="#publish"><span class="vc-route-n">6</span><span class="vc-route-t">Publicar: GitHub, Vercel, tu celular</span><span class="vc-route-l">la dirección que vas a compartir</span></a></li>
-<li><span class="vc-route-h">13:15 · 15 min</span><a class="vc-route-a" href="#deck"><span class="vc-route-n">7</span><span class="vc-route-t">Una presentación HTML en cinco minutos</span><span class="vc-route-l">un prompt, seis diapositivas</span></a></li>
-<li><span class="vc-route-h">13:30 · 35 min</span><a class="vc-route-a" href="#own-skill"><span class="vc-route-n">8</span><span class="vc-route-t">Tu propia skill: my-brand</span><span class="vc-route-l">se escribe una vez, se aplica siempre</span></a></li>
-<li><span class="vc-route-h">14:05 · 25 min</span><a class="vc-route-a" href="#close"><span class="vc-route-n">9</span><span class="vc-route-t">Pitches, lo que viene, tarea</span><span class="vc-route-l">60 segundos cada uno, voluntarios</span></a></li>
+<li><span class="vc-route-h">12:30 · 75 min</span><a class="vc-route-a" href="#publish"><span class="vc-route-n">6</span><span class="vc-route-t">Publicar, todos juntos, paso a paso</span><span class="vc-route-l">GitHub, Vercel, tu celular</span></a></li>
+<li><span class="vc-route-h">13:45 · 15 min</span><a class="vc-route-a" href="#deck"><span class="vc-route-n">7</span><span class="vc-route-t">Una presentación HTML en cinco minutos</span><span class="vc-route-l">un prompt, seis diapositivas, con tu marca</span></a></li>
+<li><span class="vc-route-h">14:00 · 30 min</span><a class="vc-route-a" href="#close"><span class="vc-route-n">8</span><span class="vc-route-t">Pitches, lo que viene, tarea</span><span class="vc-route-l">60 segundos cada uno, voluntarios</span></a></li>
 </ol>
 </section>
 <section id="demo" class="level2">
@@ -269,42 +271,11 @@ Cómo usar esta página
 </section>
 <section id="setup-check" class="level2">
 <h2 class="anchored" data-anchor-id="setup-check">2 · Revisión de instalación</h2>
-<p>Abre una terminal (en VS Code: <strong>Terminal → New Terminal</strong>) y corre las cinco pruebas de la <a href="setup-es.html">guía de instalación</a>. Escribe una línea, presiona Enter, lee la respuesta y pasa a la siguiente.</p>
-<table class="table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Prueba</th>
-<th>Pasa cuando</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1. <code>code --version</code></td>
-<td>muestra un número</td>
-</tr>
-<tr class="even">
-<td>2. <code>git config --global user.email</code></td>
-<td>muestra el correo de tu cuenta de GitHub</td>
-</tr>
-<tr class="odd">
-<td>3. <code>node -v</code></td>
-<td>muestra v22 o superior</td>
-</tr>
-<tr class="even">
-<td>4. <code>claude</code>, luego dentro <code>/status</code>, luego <code>/exit</code></td>
-<td>aparece tu cuenta de Claude</td>
-</tr>
-<tr class="odd">
-<td>5. El panel</td>
-<td>el ícono Spark (✻) o <strong>✻ Claude Code</strong> en la barra de estado, abajo en VS Code, abre el panel de Claude Code</td>
-</tr>
-</tbody>
-</table>
-<p>Si una prueba falla, la guía de instalación tiene la solución. Si después de diez minutos sigue fallando, siéntate con un vecino y trabajen en pareja en su notebook hasta el café; el profesor arregla el tuyo en ese momento.</p>
+<p>Abre una terminal (en VS Code: <strong>Terminal → New Terminal</strong>) y pega el verificador de la <a href="setup-es.html#check">guía de instalación</a>. Solo lee; no cambia nada. Cada línea muestra ✓ o ✗, y cada ✗ trae su solución. El verificador responde en inglés: basta con mirar los ✓ y los ✗.</p>
+<div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Mac</div><div class="vc-prompt-b">curl -fsSL https://hizocar.github.io/vibe_coding_mba/check.sh | bash</div></div>
+<div class="vc-prompt"><div class="vc-prompt-h">En PowerShell · Windows</div><div class="vc-prompt-b">irm https://hizocar.github.io/vibe_coding_mba/check.ps1 | iex</div></div>
+<p>Dos revisiones más, a la vista: el panel <strong>✻ Claude Code</strong> se abre en VS Code, y la dirección de tu <strong>ensayo general</strong> (el proyecto de calentamiento que publicaste en casa, ver la <a href="setup-es.html#rehearsal">guía de instalación</a>) se abre en tu celular. Si eso funciona, GitHub y Vercel ya están vinculados a tu notebook, y el bloque de publicar después del café es la segunda vez que lo haces.</p>
+<p>Un ✗ que no logras arreglar en diez minutos: trabaja en pareja en el notebook de tu vecino hasta el café; el profesor arregla el tuyo en ese momento.</p>
 <p>Luego crea la carpeta de tu proyecto, aquí llamada <code>mi-web</code>: elige tu propio nombre, en minúsculas, sin espacios ni tildes. Va en <code>Proyectos</code>, <strong>fuera</strong> del Escritorio, Documentos, iCloud, OneDrive o Google Drive, que sincronizan archivos mientras Claude los escribe.</p>
 <div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Mac</div><div class="vc-prompt-b">mkdir -p ~/Proyectos/mi-web &amp;&amp; code ~/Proyectos/mi-web</div></div>
 <div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Windows</div><div class="vc-prompt-b">mkdir $HOME\Proyectos\mi-web; code $HOME\Proyectos\mi-web</div></div>
@@ -396,7 +367,7 @@ Cómo usar esta página
 <div class="d1-perm-r go d1-a"><span class="a"><i></i>Sí</span><span class="q">Crear o editar archivos de tu proyecto.</span></div>
 <div class="d1-perm-r go2 d1-a"><span class="a"><i></i>Sí, y no preguntes de nuevo</span><span class="q">Comandos que se repiten todo el día: <code>npm install …</code>, <code>npm run dev</code>. En la pantalla dice <em>Yes, and don't ask again</em>.</span></div>
 <div class="d1-perm-r stop d1-a"><span class="a"><i></i>Detente y pregunta por qué</span><span class="q"><code>rm</code>, <code>sudo</code>, <code>git push --force</code>, o cualquier cosa fuera de tu carpeta. Pregunta: "¿para qué necesitas esto?"</span></div>
-<div class="d1-perm-r exc d1-a"><span class="a"><i></i>La única excepción</span><span class="q">Escribir en <code>~/.claude/skills</code> cuando crees tu propia skill a las 13:30: sí, ahí viven las skills personales.</span></div>
+<div class="d1-perm-r exc d1-a"><span class="a"><i></i>La única excepción</span><span class="q">Escribir en <code>~/.claude/skills</code> cuando crees tu propia skill a las 11:30: sí, ahí viven las skills personales.</span></div>
 </div>
 </div>
 <div class="vc-practice">
@@ -443,7 +414,7 @@ Cómo usar esta página
 <div class="d1-g"><span class="l d1-a"><b>6</b>Probar</span><span class="t"><i class="d1-grow" style="--x:53.33%;--w:13.33%"></i><em class="d1-f" style="--x:53.33%;--w:13.33%">10 min</em></span></div>
 <div class="d1-g is-late"><span class="l d1-a"><b>7</b>Cambios</span><span class="t"><i class="d1-grow" style="--x:66.67%;--w:20.00%"></i><em class="d1-f" style="--x:66.67%;--w:20.00%">15 min</em></span></div>
 <div class="d1-g is-late"><span class="l d1-a"><b>8</b>Volver atrás</span><span class="t"><i class="d1-grow" style="--x:86.67%;--w:6.67%"></i><em class="d1-f" style="--x:86.67%;--w:6.67%">5 min</em></span></div>
-<div class="d1-g is-late"><span class="l d1-a"><b>9</b>Commit</span><span class="t"><i class="d1-grow" style="--x:93.33%;--w:6.67%"></i><em class="d1-f" style="--x:93.33%;--w:6.67%">5 min</em></span></div>
+<div class="d1-g is-late"><span class="l d1-a"><b>9</b>Guardar versión</span><span class="t"><i class="d1-grow" style="--x:93.33%;--w:6.67%"></i><em class="d1-f" style="--x:93.33%;--w:6.67%">5 min</em></span></div>
 </div>
 <div class="d1-axis"><span></span><div><span>10:15</span><span>10:30</span><span>10:45</span><span>11:00</span><span>11:15</span><span>11:30</span></div></div>
 <p class="d1-cap">Los 75 minutos del laboratorio. El paso más largo es esperar mientras Claude construye: <strong>lee cada permiso y no empieces otra cosa mientras tanto.</strong></p>
@@ -460,7 +431,7 @@ Cómo usar esta página
 <li><strong>Pruébala como un visitante (10 min).</strong> Léela como la leería tu público. Revisa cada afirmación que Claude escribió sobre tu negocio: precios, promesas, cifras, nombres. Inventa algunas que suenan creíbles; quita lo que no sea cierto. Luego angosta la ventana del navegador, como un celular. Anota las tres cosas que menos te gustan.</li>
 <li><strong>Un cambio a la vez (15 min).</strong> Arregla esas tres cosas, un prompt cada una, mirando la página después de cada cambio.</li>
 <li><strong>Vuelve atrás una vez, a propósito (5 min).</strong> Pide un cambio que no te guste y luego deshazlo: pasa el mouse sobre tu mensaje en el panel, presiona el botón de rewind y elige <em>Rewind code to here</em> (volver el código a este punto). (En la terminal, <code>/rewind</code> o <strong>Esc</strong> dos veces.) Así sales de un camino equivocado en segundos.</li>
-<li><strong>Guarda tu avance (5 min).</strong> Pide: "Haz commit de todo con el mensaje 'primera versión'." Un commit es una foto guardada del proyecto, a la que siempre puedes volver.</li>
+<li><strong>Guarda una versión (5 min).</strong> Pídele a Claude: "Guarda una versión del proyecto con el mensaje 'primera versión'." Una versión guardada (en git, un <em>commit</em>) es una foto del proyecto a la que siempre puedes volver. La toma Claude; tú nunca escribes git.</li>
 </ol>
 </div>
 <div class="vc-prompt is-strong"><div class="vc-prompt-h">Tú, a Claude · el primer prompt (en modo plan)</div><div class="vc-prompt-b">Quiero crear la web de [mi idea, en una frase].
@@ -477,32 +448,44 @@ Primero explícame en palabras simples qué crees que está pasando. Luego arré
 <p>Describe lo que <strong>ves</strong>, no lo que crees que debería hacer el código. “El botón no hace nada cuando lo toco” es mejor que “arregla el JavaScript”. Si el mismo error vuelve tres veces, deja de pedir arreglos: presiona <strong>Esc</strong>, vuelve atrás con rewind hasta antes de que empezara el problema y pide el cambio de otra forma.</p>
 </section>
 <section id="skills" class="level2">
-<h2 class="anchored" data-anchor-id="skills">5 · Skills y memoria</h2>
-<section id="skills-manuales-que-claude-abre-cuando-el-trabajo-los-necesita" class="level3">
-<h3 class="anchored" data-anchor-id="skills-manuales-que-claude-abre-cuando-el-trabajo-los-necesita">Skills: manuales que Claude abre cuando el trabajo los necesita</h3>
+<h2 class="anchored" data-anchor-id="skills">5 · Tu skill y la memoria del proyecto</h2>
+<section id="una-skill-un-manual-que-claude-abre-cuando-el-trabajo-lo-necesita" class="level3">
+<h3 class="anchored" data-anchor-id="una-skill-un-manual-que-claude-abre-cuando-el-trabajo-lo-necesita">Una skill: un manual que Claude abre cuando el trabajo lo necesita</h3>
 <div class="d1" data-d1="">
 <div class="d1-shelfwrap">
 <div>
-<p class="d1-ask d1-a">“Rediseña mi página de inicio para que se vea premium.”</p>
+<p class="d1-ask d1-a">“Rediseña mi página de inicio.”</p>
 <div class="d1-shelf">
-<div class="d1-book h2 d1-a"><span>skill-creator</span></div>
-<div class="d1-book is-pick d1-a"><span>frontend-design</span></div>
-<div class="d1-book h3 is-yours d1-a"><span>my-brand</span></div>
+<div class="d1-book h2 d1-a"><span>pdf</span></div>
+<div class="d1-book is-pick is-yours d1-a"><span>my-brand</span></div>
+<div class="d1-book h3 d1-a"><span>frontend-design</span></div>
 </div>
 </div>
-<div class="d1-shelf-note d1-a"><p>Una skill es un manual para un tipo de trabajo. Claude lee solo su lomo, una descripción de una línea, hasta que un pedido calza; entonces lo abre.</p><p>Las skills vienen en <strong>plugins</strong>. Hoy: frontend-design a las 11:30, skill-creator y my-brand a las 13:30.</p></div>
+<div class="d1-shelf-note d1-a"><p>Una skill es un manual para un tipo de trabajo. Claude lee solo su lomo, una descripción de una línea, hasta que un pedido calza; entonces lo abre.</p><p>Hoy escribes la tuya, <strong>my-brand</strong>, y la usas de inmediato. Sin plugins que instalar.</p></div>
 </div>
 </div>
-<p>Instala el plugin de diseño desde el catálogo oficial de Anthropic. Hazlo en la terminal de VS Code, donde el catálogo ya está configurado:</p>
-<div class="vc-prompt"><div class="vc-prompt-h">En la terminal de VS Code · escribe <code>claude</code> y luego cada línea dentro, una a la vez</div><div class="vc-prompt-b">claude
-/plugin install frontend-design@claude-plugins-official
-/exit</div></div>
-<p>Vuelve al panel. Si dice <em>Restart Claude to apply plugin changes</em>, hazlo. Escribe <code>/skills</code> para ver lo que tienes ahora; <code>/plugins</code> en el panel los administra. Un plugin puede ejecutar comandos en tu computador: instala solo desde el catálogo oficial o de autores que conozcas, como harías con cualquier programa.</p>
-<div class="vc-prompt is-strong"><div class="vc-prompt-h">Tú, a Claude · el rediseño (20 min)</div><div class="vc-prompt-b">Usa la skill frontend-design para mejorar el diseño de mi página de inicio. Primero propón dos direcciones visuales distintas, en pocas líneas cada una, y espera a que yo elija.</div></div>
-<p>Elige una, mira el resultado en una ventana angosta y pide uno o dos cambios.</p>
+<p><strong>Créala (15 min).</strong> Escribe tus colores y tu tono una vez, como skill, y cada página, diapositiva y texto que venga después sale con tu marca sin pedirlo.</p>
+<div class="vc-prompt is-strong"><div class="vc-prompt-h">Tú, a Claude · crea my-brand</div><div class="vc-prompt-b">Crea una skill personal llamada my-brand en ~/.claude/skills/my-brand/SKILL.md. Escríbela directamente, sin plugins. Contiene mis colores ([#XXXXXX], [#XXXXXX]), mis tipografías ([nombres]) y el tono de mis textos: [cercano, sin tecnicismos]. Su descripción debe decir que la use siempre que le pida una página, una diapositiva o un texto para mi proyecto. Muéstrame el archivo cuando termines.</div></div>
+<p>Claude va a pedir escribir fuera de tu carpeta, en <code>~/.claude/skills</code>. Esta es la única excepción a la regla de permisos: responde que sí. Lee el archivo que te muestra: es texto plano, y sus primeras líneas (la <em>description</em>) son lo que Claude lee para decidir cuándo usarla.</p>
+<div class="d1" data-d1="">
+<div class="d1-scope">
+<div class="d1-a"><p class="lab"><b>Personal</b>: todos los proyectos de este notebook</p><div class="d1-tree"><b>~/.claude/skills/</b>
+└─ my-brand/
+   └─ <span class="hl">SKILL.md</span></div></div>
+<div class="d1-a"><p class="lab">Solo <b>este proyecto</b></p><div class="d1-tree"><b>~/Proyectos/mi-web/</b>
+├─ CLAUDE.md
+├─ app/
+└─ public/slides.html</div></div>
+</div>
+<p class="d1-cap">Cuando trabajas en <code>mi-web</code>, Claude lee ambos: el CLAUDE.md del proyecto, y tus skills personales cuando un pedido calza.</p>
+</div>
+<p><strong>Úsala (20 min).</strong> Empieza una conversación nueva (<code>/clear</code>, o el botón de conversación nueva del panel), para que solo la skill conozca tu marca:</p>
+<div class="vc-prompt is-strong"><div class="vc-prompt-h">Tú, a Claude · el rediseño</div><div class="vc-prompt-b">Rediseña mi página de inicio usando my-brand. Primero propón dos direcciones, en pocas líneas cada una, y espera a que yo elija.</div></div>
+<p>Elige una, mira el resultado en una ventana angosta y pide uno o dos cambios. Si Claude no menciona my-brand, escribe <code>/skills</code>: si no aparece, reinicia el panel; si aparece pero no la usa, pídele a Claude que haga su descripción más específica.</p>
+<p><em>Opcional, para curiosos:</em> Anthropic publica skills listas para usar dentro de plugins. En el panel, escribe <code>/plugins</code> para explorarlas; <strong>frontend-design</strong> es una buena primera. Hoy no hace falta.</p>
 </section>
-<section id="claude.md-la-memoria-del-proyecto" class="level3">
-<h3 class="anchored" data-anchor-id="claude.md-la-memoria-del-proyecto">CLAUDE.md: la memoria del proyecto</h3>
+<section id="claude.md-la-memoria-del-proyecto-10-min" class="level3">
+<h3 class="anchored" data-anchor-id="claude.md-la-memoria-del-proyecto-10-min">CLAUDE.md: la memoria del proyecto (10 min)</h3>
 <div class="d1" data-d1="">
 <div class="d1-mem">
 <div class="d1-conv is-old d1-a"><span class="h">La conversación de esta mañana</span><span>tu brief</span><span>"el sitio en español"</span><span>"revisa la vista en celular"</span></div>
@@ -511,8 +494,7 @@ Primero explícame en palabras simples qué crees que está pasando. Luego arré
 </div>
 <p class="d1-cap">Lo que Claude debe saber siempre va en <code>CLAUDE.md</code>, en la raíz de tu proyecto.</p>
 </div>
-<p>Créalo ahora: escribe <code>/init</code> en el panel, o simplemente pide <em>“Crea un CLAUDE.md para este proyecto.”</em></p>
-<p>Abre el archivo y agrega unas líneas tuyas. La sección más útil es la última: cada vez que Claude cometa un error que no quieres que se repita, dile <em>“agrega esto a CLAUDE.md para que no vuelva a pasar”</em>.</p>
+<p>Créalo ahora: escribe <code>/init</code> en el panel, o simplemente pide <em>“Crea un CLAUDE.md para este proyecto.”</em> Luego agrega unas líneas tuyas. La sección más útil es la última: cada vez que Claude cometa un error que no quieres que se repita, dile <em>“agrega esto a CLAUDE.md para que no vuelva a pasar”</em>.</p>
 <div class="vc-prompt"><div class="vc-prompt-h">Un ejemplo · CLAUDE.md</div><div class="vc-prompt-b"># Web de Asesorías Norte
 
 ## Qué es
@@ -521,36 +503,56 @@ El sitio de una consultora de dos personas: qué hacemos, para quién, agenda un
 ## Reglas
 - Escribe los textos del sitio en español y háblame en español.
 - Stack: Next.js + Tailwind, publicado en Vercel.
-- Para diseño, usa la skill frontend-design.
+- Para diseño y textos, usa la skill my-brand.
 - Nunca pongas llaves ni contraseñas en el código.
 
 ## Reglas que salieron de errores reales
 - La vista en celular se revisa antes de decir "listo".</div></div>
-<p>Haz commit de nuevo: <em>“Haz commit de todo con el mensaje ‘diseño y CLAUDE.md’.”</em></p>
+<p>Luego: <em>“Guarda una versión del proyecto con el mensaje ‘my-brand y CLAUDE.md’.”</em></p>
 </section>
 </section>
 <section id="publish" class="level2">
-<h2 class="anchored" data-anchor-id="publish">6 · Publicar</h2>
-<figure class="vc-fig figure" data-fig="c1-ship-es"><figcaption class="figure-caption">Tu web corre en localhost; un commit guarda una foto; un push la sube a tu repositorio privado de GitHub; Vercel ve el push, reconstruye y la sirve en una dirección pública que abres en el celular.</figcaption></figure>
+<h2 class="anchored" data-anchor-id="publish">6 · Publicar, todos juntos</h2>
+<section id="tres-movimientos-tres-palabras" class="level3">
+<h3 class="anchored" data-anchor-id="tres-movimientos-tres-palabras">Tres movimientos, tres palabras</h3>
+<div class="d1" data-d1="">
+<div class="d1-moves">
+<div class="d1-card d1-move d1-a"><span class="ic"><i class="lg lg-claude" aria-hidden="true"></i></span><p class="w">Guardar una versión</p><p class="g">git: commit</p><p>Tu notebook guarda una foto del proyecto en un momento en que funcionaba.</p><p class="who">Lo hace <b>Claude</b> cuando se lo pides.</p></div>
+<span class="d1-arrow d1-a" aria-hidden="true">→</span>
+<div class="d1-card d1-move d1-a"><span class="ic"><i class="lg lg-github" aria-hidden="true"></i></span><p class="w">Subir</p><p class="g">git: push</p><p>La foto va a GitHub, tu drive privado con todas las versiones.</p><p class="who"><b>Tú</b>, un botón: Publish Branch, luego Sync Changes.</p></div>
+<span class="d1-arrow d1-a" aria-hidden="true">→</span>
+<div class="d1-card d1-move is-key d1-a"><span class="ic"><i class="lg lg-vercel" aria-hidden="true"></i></span><p class="w">Publicar</p><p class="g">Vercel: deploy</p><p>Vercel ve la foto nueva y actualiza tu web pública en alrededor de un minuto.</p><p class="who"><b>Automático</b>, después de la primera vez.</p></div>
+</div>
+<p class="d1-cap">Vas a escuchar las palabras de git. Solo necesitas los tres movimientos: <strong>guardar, subir, y se publica solo.</strong></p>
+</div>
+</section>
+<section id="paso-a-paso-todos-juntos-75-min" class="level3">
+<h3 class="anchored" data-anchor-id="paso-a-paso-todos-juntos-75-min">Paso a paso, todos juntos (75 min)</h3>
+<p>El profesor hace cada paso en la pantalla y tú lo haces al mismo tiempo. Trabaja <strong>en pareja</strong>: uno maneja y el otro lee el paso en voz alta y revisa. Después de cada paso, <strong>levanta la mano cuando veas</strong> lo que dice el paso. Nadie avanza solo.</p>
 <div class="d1" data-d1="">
 <div class="d1-path">
-<div class="d1-card d1-a"><span class="n"><b>1</b><i class="lg lg-claude" aria-hidden="true"></i></span><p class="d1-h">Pídele a Claude que revise</p><p>Sin llaves, sin archivos .env, todo con commit. Sin push.</p></div>
+<div class="d1-card d1-a"><span class="n"><b>1</b><i class="lg lg-claude" aria-hidden="true"></i></span><p class="d1-h">Claude revisa y guarda</p><p>Sin llaves, sin archivos .env. Una versión con todo.</p></div>
 <div class="d1-card d1-a"><span class="n"><b>2</b><i class="lg lg-vscode" aria-hidden="true"></i><i class="lg lg-github" aria-hidden="true"></i></span><p class="d1-h">Publish Branch</p><p>Source Control → repositorio privado de GitHub.</p></div>
 <div class="d1-card d1-a"><span class="n"><b>3</b><i class="lg lg-vercel" aria-hidden="true"></i></span><p class="d1-h">Import, Deploy</p><p>vercel.com/new. No cambies nada.</p></div>
-<div class="d1-card d1-a"><span class="n"><b>4</b><span class="phone" aria-hidden="true"></span></span><p class="d1-h">Ábrela en tu celular</p><p>Luego un cambio, commit, Sync Changes.</p></div>
+<div class="d1-card d1-a"><span class="n"><b>4</b><span class="phone" aria-hidden="true"></span></span><p class="d1-h">Celular, luego un cambio</p><p>Claude guarda una versión, tú presionas Sync Changes.</p></div>
 </div>
 </div>
-<p><strong>Sube a <span class="d1-tool"><i class="lg lg-github" aria-hidden="true"></i>GitHub</span> (15 min).</strong> Dos pasos, en este orden. Primero, pídele a Claude que revise:</p>
-<div class="vc-prompt is-strong"><div class="vc-prompt-h">Tú, a Claude · antes del primer push</div><div class="vc-prompt-b">Revisa que nada de lo que voy a subir contenga llaves, contraseñas ni archivos .env, y que todo tenga commit. No hagas push.</div></div>
-<p>Luego, tú: abre <strong>Source Control</strong> en VS Code (el ícono de ramas a la izquierda, o Ctrl + Shift + G), presiona <strong>Publish Branch</strong> y elige <strong>Publish to GitHub private repository</strong>. La primera vez, VS Code te pide iniciar sesión en GitHub en el navegador.</p>
-<p><strong>Importa en <span class="d1-tool"><i class="lg lg-vercel" aria-hidden="true"></i>Vercel</span> (15 min).</strong> Entra a <a href="https://vercel.com/new">vercel.com/new</a>, con tu sesión de GitHub. Busca tu repositorio, presiona <strong>Import</strong>, no cambies nada, presiona <strong>Deploy</strong>. En uno o dos minutos tienes una dirección como <code>mi-web.vercel.app</code>. Si tu repositorio no aparece en la lista, elige <strong>Adjust GitHub App Permissions</strong>, dale a Vercel acceso a todos los repositorios (o a este), guarda y vuelve.</p>
-<p><strong>Ábrela en tu celular (5 min).</strong> Luego un cambio pequeño: commit, <strong>Sync Changes</strong>, y Vercel lo publica solo en alrededor de un minuto.</p>
-<p><strong>Una regla de proyectos reales: lo que está publicado tiene que estar en GitHub.</strong> Commit y push primero, siempre, para que el siguiente deploy automático no deshaga tu trabajo. (Las llaves llegan el Día 2, con sus propias reglas.)</p>
-<p>Un deploy fallido no rompe tu web: Vercel mantiene la última versión que funcionó. Revisa <em>Cuando algo sale mal</em>, más abajo.</p>
+<p><strong>Paso 1 · Claude revisa y guarda (10 min).</strong></p>
+<div class="vc-prompt is-strong"><div class="vc-prompt-h">Tú, a Claude · antes de subir</div><div class="vc-prompt-b">Revisa que nada de lo que voy a subir contenga llaves, contraseñas ni archivos .env, y guarda una versión con todo. No lo subas.</div></div>
+<p><em>Levanta la mano cuando</em> Claude diga que la versión quedó guardada y que no encontró llaves.</p>
+<p><strong>Paso 2 · Sube a <span class="d1-tool"><i class="lg lg-github" aria-hidden="true"></i>GitHub</span> (15 min).</strong> En VS Code, abre <strong>Source Control</strong> (el ícono de ramas a la izquierda, o Ctrl + Shift + G). Presiona <strong>Publish Branch</strong> y elige <strong>Publish to GitHub private repository</strong>. Vinculaste GitHub con VS Code en el ensayo general en casa, así que no debería pedirte iniciar sesión de nuevo; si lo pide, acepta en el navegador y vuelve.</p>
+<p><em>Levanta la mano cuando</em> el repositorio se abra en github.com con tus archivos y la palabra <strong>Private</strong> junto a su nombre.</p>
+<p><strong>Paso 3 · Publica en <span class="d1-tool"><i class="lg lg-vercel" aria-hidden="true"></i>Vercel</span> (20 min).</strong> Entra a <a href="https://vercel.com/new">vercel.com/new</a>, con tu sesión de GitHub. Busca tu repositorio, presiona <strong>Import</strong>, no cambies nada, presiona <strong>Deploy</strong>. Tarda uno o dos minutos. Si tu repositorio no aparece en la lista, elige <strong>Adjust GitHub App Permissions</strong>, dale a Vercel acceso a todos los repositorios, guarda y vuelve.</p>
+<p><em>Levanta la mano cuando</em> Vercel muestre <em>Congratulations</em> y una dirección como <code>mi-web.vercel.app</code>.</p>
+<p><strong>Paso 4 · Tu celular, luego un cambio (20 min).</strong> Abre la dirección en tu celular. Luego pídele a Claude un cambio pequeño y visible (el título, un color), míralo en localhost y pide: <em>“Guarda una versión del proyecto con el mensaje ‘nuevo título’.”</em> En <strong>Source Control</strong>, presiona <strong>Sync Changes</strong>. Espera alrededor de un minuto y recarga la página en tu celular.</p>
+<p><em>Levanta la mano cuando</em> el cambio aparezca solo en tu celular. Ese es el ciclo que vas a usar desde ahora: <strong>pedir, mirar, guardar, subir, se publica.</strong></p>
+<p><strong>Margen (10 min).</strong> Para las parejas que lo necesiten. Un deploy fallido no rompe tu web: Vercel mantiene la última versión que funcionó. Revisa <em>Cuando algo sale mal</em>, más abajo.</p>
+<p><strong>Una regla de proyectos reales: lo que está publicado tiene que estar en GitHub.</strong> Guarda y sube primero, siempre, para que la siguiente publicación automática no deshaga tu trabajo. (Las llaves llegan el Día 2, con sus propias reglas.)</p>
+</section>
 </section>
 <section id="deck" class="level2">
 <h2 class="anchored" data-anchor-id="deck">7 · Una presentación HTML en cinco minutos</h2>
-<p>Sin PowerPoint: un archivo HTML se abre en cualquier navegador, proyector o celular, y Claude lo escribe en un par de minutos.</p>
+<p>Sin PowerPoint: un archivo HTML se abre en cualquier navegador, proyector o celular, y Claude lo escribe en un par de minutos. Tu skill my-brand le pone tus colores sin que lo pidas.</p>
 <div class="vc-prompt is-strong"><div class="vc-prompt-h">Tú, a Claude · la presentación</div><div class="vc-prompt-b">Crea una presentación HTML de 6 diapositivas sobre mi proyecto en un solo archivo, public/slides.html. Diapositivas: el problema, para quién es, qué hace mi web, cómo funciona, por qué ahora, qué necesito. Una idea por diapositiva, letra grande, los colores de mi sitio, flechas del teclado para avanzar, que funcione en el celular. Sin librerías externas.</div></div>
 <div class="d1" data-d1="">
 <div class="d1-map">
@@ -564,33 +566,11 @@ El sitio de una consultora de dos personas: qué hacemos, para quién, agenda un
 <div class="d1-url d1-a"><div class="d1-mock-bar"><i></i><i></i><i></i><span>mi-web.vercel.app/<b>slides.html</b></span></div><div class="body"><i class="lg lg-vercel" aria-hidden="true"></i>Se publica tal cual, en la raíz de tu dirección.</div></div>
 </div>
 </div>
-<p>Abre <code>http://localhost:3000/slides.html</code>. Corrige con un solo prompt la diapositiva que menos te guste. Haz commit y push: la presentación ya es pública en <code>mi-web.vercel.app/slides.html</code>, y ese es el link que compartes.</p>
-</section>
-<section id="own-skill" class="level2">
-<h2 class="anchored" data-anchor-id="own-skill">8 · Tu propia skill: my-brand</h2>
-<p>Escribe tus colores y tu tono una vez, como skill, y cada página, diapositiva y texto futuro sale bien sin pedirlo.</p>
-<div class="d1" data-d1="">
-<div class="d1-scope">
-<div class="d1-a"><p class="lab"><b>Personal</b>: todos los proyectos de este notebook</p><div class="d1-tree"><b>~/.claude/skills/</b>
-└─ my-brand/
-   └─ <span class="hl">SKILL.md</span></div></div>
-<div class="d1-a"><p class="lab">Solo <b>este proyecto</b></p><div class="d1-tree"><b>~/Proyectos/mi-web/</b>
-├─ CLAUDE.md
-├─ app/
-└─ public/slides.html</div></div>
-</div>
-<p class="d1-cap">Cuando trabajas en <code>mi-web</code>, Claude lee ambos: el CLAUDE.md del proyecto, y tus skills personales cuando un pedido calza.</p>
-</div>
-<div class="vc-prompt"><div class="vc-prompt-h">En la terminal de VS Code · escribe <code>claude</code> y luego cada línea dentro, una a la vez</div><div class="vc-prompt-b">claude
-/plugin install skill-creator@claude-plugins-official
-/exit</div></div>
-<div class="vc-prompt is-strong"><div class="vc-prompt-h">Tú, a Claude · crea la skill (15 min)</div><div class="vc-prompt-b">Usa skill-creator para crear una skill personal llamada my-brand con mis colores ([#XXXXXX], [#XXXXXX]), mis tipografías ([nombres]) y el tono de mis textos: [cercano, sin tecnicismos]. Su descripción debe decir que se use cada vez que pida una página, una diapositiva o un texto para mi proyecto. Guárdala en ~/.claude/skills/my-brand, como skill personal, no dentro de este proyecto. No crees casos de prueba ni corras evaluaciones: solo escribe el SKILL.md y muéstramelo.</div></div>
-<p>Claude va a pedir escribir fuera de tu carpeta, en <code>~/.claude/skills</code>. Esta es la única excepción a la regla de permisos: responde que sí. Luego lee lo que escribió: en la terminal, <code>code ~/.claude/skills/my-brand/SKILL.md</code>. Es texto plano, y sus primeras líneas (la <em>description</em>) son lo que Claude lee para decidir cuándo usarla.</p>
-<p><strong>Pruébala (10 min).</strong> Empieza una conversación nueva (<code>/clear</code>, o el botón de conversación nueva del panel) y pide: <em>“Hazme una lista de precios de una página para mi proyecto.”</em> No menciones colores ni tono. Si el resultado sale con tu marca, la skill funciona. Si <code>/skills</code> no la muestra, reinicia el panel. Si aparece pero no se usa, pídele a Claude que haga su descripción más específica.</p>
+<p>Abre <code>http://localhost:3000/slides.html</code>. Corrige con un solo prompt la diapositiva que menos te guste. Luego el ciclo: Claude guarda una versión, tú presionas <strong>Sync Changes</strong>. La presentación ya es pública en <code>mi-web.vercel.app/slides.html</code>, y ese es el link que compartes.</p>
 </section>
 <section id="close" class="level2">
-<h2 class="anchored" data-anchor-id="close">9 · Pitches y lo que viene</h2>
-<p><strong>Pitches (15 min).</strong> Voluntarios proyectan su <code>slides.html</code> y presentan en 60 segundos. El curso dice una cosa que funciona y una pregunta que haría un cliente.</p>
+<h2 class="anchored" data-anchor-id="close">8 · Pitches y lo que viene</h2>
+<p><strong>Pitches (20 min).</strong> Voluntarios proyectan su <code>slides.html</code> y presentan en 60 segundos. El curso dice una cosa que funciona y una pregunta que haría un cliente.</p>
 <p><strong>Lo que viene.</strong> El Día 2 (sábado 16 de enero de 2027) agrega una base de datos y un inicio de sesión con <span class="d1-tool"><i class="lg lg-supabase" aria-hidden="true"></i>Supabase</span>, conectada a Claude por MCP, una función de IA dentro de tu app y una primera automatización. El Día 3 (domingo 17 de enero) es seguridad, una presentación construida con tu evidencia y el Demo Day.</p>
 </section>
 <section id="cuando-algo-sale-mal" class="level2">
@@ -608,36 +588,52 @@ El sitio de una consultora de dos personas: qué hacemos, para quién, agenda un
 </thead>
 <tbody>
 <tr class="odd">
+<td>El verificador muestra ✗</td>
+<td>Aplica la solución que aparece bajo esa línea, cierra y vuelve a abrir la terminal, y corre el verificador otra vez.</td>
+</tr>
+<tr class="even">
 <td><code>command not found: code</code> en Mac</td>
 <td>En VS Code: ⌘ + Shift + P, escribe <em>Shell Command: Install ‘code’ command in PATH</em> y presiona Enter.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><code>command not found: claude</code></td>
 <td>Cierra y vuelve a abrir la terminal. Si sigue fallando en Mac: ejecuta <code>echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc</code> y vuelve a abrirla. En Windows: agrega al PATH la carpeta que mostró el instalador (normalmente <code>%USERPROFILE%\.local\bin</code>).</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Windows: <em>running scripts is disabled on this system</em></td>
 <td>En PowerShell: <code>Set-ExecutionPolicy -Scope CurrentUser RemoteSigned</code>, responde Y y vuelve a abrir la terminal.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Claude va por mal camino</td>
 <td><strong>Esc</strong> lo detiene al instante. Luego dile lo que quieres en cambio.</td>
 </tr>
-<tr class="odd">
-<td>Un cambio empeoró las cosas</td>
-<td>Pasa el mouse sobre tu mensaje, presiona rewind, elige <em>Rewind code to here</em>. O pide: “vuelve al último commit”.</td>
-</tr>
 <tr class="even">
+<td>Un cambio empeoró las cosas</td>
+<td>Pasa el mouse sobre tu mensaje, presiona rewind, elige <em>Rewind code to here</em>. O pide: “vuelve a la última versión guardada”.</td>
+</tr>
+<tr class="odd">
 <td>El mismo error vuelve una y otra vez</td>
 <td>Deja de pedir arreglos. Vuelve a antes de que empezara y pide distinto, o pide: “Encuentra la causa antes de cambiar nada: [lo que ves]”.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><code>localhost:3000</code> no abre</td>
 <td>Pídele a Claude: “Levanta el servidor de desarrollo y dime la URL.” Puede que otro programa use el puerto; elegirá el 3001.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Funciona en tu notebook, no en Vercel</td>
-<td>Dale a Claude el error de Vercel: <em>“Explícame la causa en palabras simples, arréglalo y corre npm run build antes de que vuelva a hacer push.”</em></td>
+<td>Dale a Claude el error de Vercel: <em>“Explícame la causa en palabras simples, arréglalo y corre npm run build antes de que vuelva a subir.”</em></td>
+</tr>
+<tr class="even">
+<td><strong>Publish Branch</strong> no aparece</td>
+<td>Source Control muestra <em>Initialize Repository</em> en su lugar: pídele a Claude que “guarde una versión del proyecto” primero y vuelve.</td>
+</tr>
+<tr class="odd">
+<td><strong>Sync Changes</strong> no hace nada, o no hay nada que sincronizar</td>
+<td>Claude todavía no ha guardado una versión. Pide: “Guarda una versión del proyecto con el mensaje ‘lo que cambió’.”</td>
+</tr>
+<tr class="even">
+<td>VS Code te pide iniciar sesión en GitHub</td>
+<td>Acepta: se abre el navegador, autorizas y vuelves a VS Code. Pasa una vez por notebook.</td>
 </tr>
 <tr class="odd">
 <td>Vercel: <em>No Next.js version detected</em></td>
@@ -689,12 +685,12 @@ El sitio de una consultora de dos personas: qué hacemos, para quién, agenda un
 <td>Crea CLAUDE.md a partir de tu proyecto</td>
 </tr>
 <tr class="even">
-<td><code>/plugins</code> (panel) · <code>/plugin</code> (terminal)</td>
-<td>Explorar e instalar plugins</td>
-</tr>
-<tr class="odd">
 <td><code>/skills</code></td>
 <td>Lista las skills que tienes</td>
+</tr>
+<tr class="odd">
+<td><strong>Source Control</strong> → <strong>Sync Changes</strong> (VS Code)</td>
+<td>Sube las versiones que guardó Claude; Vercel las publica</td>
 </tr>
 <tr class="even">
 <td><code>/status</code></td>
@@ -706,24 +702,34 @@ El sitio de una consultora de dos personas: qué hacemos, para quién, agenda un
 <section id="checklist-de-hoy" class="level2">
 <h2 class="anchored" data-anchor-id="checklist-de-hoy">Checklist de hoy</h2>
 <ul class="vc-checklist" id="day1-checklist-es">
-<li>Las cinco pruebas pasan en mi notebook.</li>
+<li>El verificador muestra ✓ en cada línea, y el panel de Claude Code se abre.</li>
+<li>La dirección de mi ensayo general se abre en mi celular (GitHub y Vercel están vinculados).</li>
 <li>La carpeta de mi proyecto está en ~/Proyectos, fuera de cualquier carpeta sincronizada.</li>
-<li>Mi brief tiene cinco líneas: idea, público, la única acción, la sensación, las secciones.</li>
 <li>Leí el plan de Claude antes de aprobarlo y corregí al menos una cosa.</li>
 <li>Mi web corre en localhost:3000 y la revisé en una ventana del tamaño de un celular.</li>
 <li>Pedí al menos tres cambios, uno a la vez, mirando la página después de cada uno.</li>
 <li>Volví atrás una vez con rewind.</li>
-<li>El plugin frontend-design está instalado y lo usé para un rediseño.</li>
+<li>Claude guardó una versión de mi proyecto cuando se lo pedí.</li>
+<li>Mi skill my-brand existe, y mi rediseño la usó sin que repitiera los colores.</li>
 <li>CLAUDE.md existe, con al menos una regla mía.</li>
 <li>Mi proyecto está en un repositorio privado de GitHub, sin llaves ni archivos .env.</li>
 <li>Mi web está publicada en Vercel y la abrí en mi celular.</li>
-<li>Un cambio que subí apareció solo en la dirección pública.</li>
+<li>Un cambio que subí con Sync Changes apareció solo en mi celular.</li>
 <li>Mi presentación de seis diapositivas está publicada en mi-web.vercel.app/slides.html.</li>
-<li>Mi skill my-brand existe y funcionó en una conversación limpia sin repetirle los colores.</li>
 </ul>
 </section>
 <section id="antes-del-día-2" class="level2">
 <h2 class="anchored" data-anchor-id="antes-del-día-2">Antes del Día 2</h2>
+<div class="vc-lab">
+<p class="vc-lab-t">Ponte al día en casa (20 min)</p>
+<p class="vc-lab-time">Si no alcanzaste a crear tu skill en clase, o tu cambio no llegó a tu celular.</p>
+<ul>
+<li><strong>Crea my-brand.</strong> Abre tu proyecto en VS Code, abre el panel de Claude y pega el prompt de la <a href="#skills">parte 5</a> con tus colores, tipografías y tono.</li>
+<li><strong>Úsala una vez.</strong> En una conversación nueva: "Rediseña mi página de inicio usando my-brand. Primero propón dos direcciones y espera a que yo elija."</li>
+<li><strong>Guarda una versión.</strong> "Guarda una versión del proyecto con el mensaje 'my-brand'."</li>
+<li><strong>Súbela.</strong> Source Control → <strong>Sync Changes</strong> (o <strong>Publish Branch</strong> si es la primera vez). Un minuto después, recarga tu web en el celular.</li>
+</ul>
+</div>
 <p><strong>Hito M1 · individual · 15% · entrega el domingo 13 de diciembre de 2026, 23:59.</strong> Una página sobre la app que vas a construir los Días 2 y 3, sobre la web de hoy:</p>
 <ul>
 <li>para quién es, y su dolor con una cifra;</li>
@@ -733,7 +739,7 @@ El sitio de una consultora de dos personas: qué hacemos, para quién, agenda un
 <li>los links a tu web y a tu presentación.</li>
 </ul>
 <p>Se evalúa con la <a href="rubric.html">rúbrica del curso</a> (en inglés) en problema y valor, y en comunicación. La retroalimentación escrita llega antes del Día 2.</p>
-<p><strong>Antes del domingo 10 de enero de 2027.</strong> Crea una cuenta gratuita de <span class="d1-tool"><i class="lg lg-supabase" aria-hidden="true"></i>Supabase</span> en <a href="https://supabase.com/dashboard">supabase.com</a> con <strong>Continue with GitHub</strong>; el Día 2 la conectamos a Claude. Mantén activo tu plan Claude Pro y sigue mejorando tu web: cada cambio que subes es práctica.</p>
+<p><strong>Antes del domingo 10 de enero de 2027.</strong> Crea una cuenta gratuita de <span class="d1-tool"><i class="lg lg-supabase" aria-hidden="true"></i>Supabase</span> en <a href="https://supabase.com/dashboard">supabase.com</a> con <strong>Continue with GitHub</strong>; el Día 2 la conectamos a Claude. Mantén activo tu plan Claude Pro y sigue mejorando tu web: cada cambio que guardas y subes es práctica.</p>
 
 
 </section>

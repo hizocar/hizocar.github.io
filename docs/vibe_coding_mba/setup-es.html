@@ -83,10 +83,10 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="assets/vc.css">
 <link rel="stylesheet" href="assets/day1.css">
 <meta property="og:title" content="Sebastián Azócar - Guía de instalación">
-<meta property="og:description" content="Tres cuentas, cuatro programas, cinco pruebas. Unos 45 minutos, antes del domingo 29 de noviembre. No necesitas saber programar.">
+<meta property="og:description" content="Tres cuentas, cuatro programas, un verificador y un ensayo general. Alrededor de una hora, en tu casa, antes del día 1. No necesitas saber programar.">
 <meta property="og:site-name" content="Sebastián Azócar">
 <meta name="twitter:title" content="Sebastián Azócar - Guía de instalación">
-<meta name="twitter:description" content="Tres cuentas, cuatro programas, cinco pruebas. Unos 45 minutos, antes del domingo 29 de noviembre. No necesitas saber programar.">
+<meta name="twitter:description" content="Tres cuentas, cuatro programas, un verificador y un ensayo general. Alrededor de una hora, en tu casa, antes del día 1. No necesitas saber programar.">
 <meta name="twitter:card" content="summary">
 </head>
 
@@ -153,8 +153,13 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#claude-code" id="toc-claude-code" class="nav-link" data-scroll-target="#claude-code">4. <i class="lg lg-claude" aria-hidden="true"></i> Claude Code</a></li>
   <li><a href="#where-your-projects-live" id="toc-where-your-projects-live" class="nav-link" data-scroll-target="#where-your-projects-live">Dónde viven tus proyectos</a></li>
   </ul></li>
-  <li><a href="#a-warm-up-that-saves-time-on-sunday-5-to-10-minutes" id="toc-a-warm-up-that-saves-time-on-sunday-5-to-10-minutes" class="nav-link" data-scroll-target="#a-warm-up-that-saves-time-on-sunday-5-to-10-minutes">Un calentamiento que ahorra tiempo el domingo (5 a 10 minutos)</a></li>
-  <li><a href="#the-five-tests" id="toc-the-five-tests" class="nav-link" data-scroll-target="#the-five-tests">Las cinco pruebas</a></li>
+  <li><a href="#check" id="toc-check" class="nav-link" data-scroll-target="#check">Parte 3 · Revisa tu notebook (5 minutos)</a>
+  <ul class="collapse">
+  <li><a href="#the-usual-fixes-on-a-mac" id="toc-the-usual-fixes-on-a-mac" class="nav-link" data-scroll-target="#the-usual-fixes-on-a-mac">Las soluciones habituales en Mac</a></li>
+  <li><a href="#the-usual-fixes-on-windows" id="toc-the-usual-fixes-on-windows" class="nav-link" data-scroll-target="#the-usual-fixes-on-windows">Las soluciones habituales en Windows</a></li>
+  </ul></li>
+  <li><a href="#rehearsal" id="toc-rehearsal" class="nav-link" data-scroll-target="#rehearsal">Parte 4 · El ensayo general (20 minutos)</a></li>
+  <li><a href="#tests" id="toc-tests" class="nav-link" data-scroll-target="#tests">Las seis pruebas</a></li>
   <li><a href="#on-a-work-laptop" id="toc-on-a-work-laptop" class="nav-link" data-scroll-target="#on-a-work-laptop">En un notebook del trabajo</a></li>
   <li><a href="#before-day-2" id="toc-before-day-2" class="nav-link" data-scroll-target="#before-day-2">Antes del día 2</a></li>
   <li><a href="#if-you-could-not-finish" id="toc-if-you-could-not-finish" class="nav-link" data-scroll-target="#if-you-could-not-finish">Si no alcanzaste a terminar</a></li>
@@ -167,7 +172,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Guía de instalación</h1>
-<p class="subtitle lead">Tres cuentas, cuatro programas, cinco pruebas. Unos 45 minutos, antes del domingo 29 de noviembre. No necesitas saber programar.</p>
+<p class="subtitle lead">Tres cuentas, cuatro programas, un verificador y un ensayo general. Alrededor de una hora, en tu casa, antes del día 1. No necesitas saber programar.</p>
 </div>
 
 
@@ -182,7 +187,7 @@ ul.task-list li input[type="checkbox"] {
 
 </header>
 
-<p>Hazlo en tu casa, antes del día 1. Si llegas con las cuentas creadas y los programas instalados, el día 1 se va en construir y no en esperar correos de confirmación. Si algo falla, ven igual: el día 1, de 08:20 a 09:00, revisamos la instalación de todos y los compañeros se ayudan entre sí.</p>
+<p>Hazlo en tu casa, antes del día 1. Si llegas con los programas instalados, el verificador mostrando ✓ en todo y tu ensayo general publicado, el día 1 se va en construir y no en instalar. Si algo falla, ven igual: el día 1, de 08:20 a 09:00, revisamos la instalación de todos y los compañeros se ayudan entre sí.</p>
 <p><strong>Regla de oro.</strong> Si un comando responde con un error en rojo, no sigas al paso siguiente. Copia el error completo y tráelo a clases, o pégalo en <a href="https://claude.ai">claude.ai</a> con: <em>“¿Qué significa esto y cómo lo arreglo en Mac / Windows?”</em></p>
 <section id="the-pieces-one-sentence-each" class="level2">
 <h2 class="anchored" data-anchor-id="the-pieces-one-sentence-each">Las piezas, en una frase cada una</h2>
@@ -291,7 +296,7 @@ git config --global user.email "tu-correo@ejemplo.com"</div></div>
 <div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Mac</div><div class="vc-prompt-b">curl -fsSL https://claude.ai/install.sh | bash</div></div>
 <div class="vc-prompt"><div class="vc-prompt-h">En PowerShell · Windows</div><div class="vc-prompt-b">irm https://claude.ai/install.ps1 | iex</div></div>
 <p>Cierra y vuelve a abrir la terminal, y escribe <code>claude</code>. La primera vez te pide iniciar sesión: elige tu <strong>cuenta de Claude (Pro o superior)</strong>, acepta en el navegador y vuelve a la terminal.</p>
-<p><strong>Prueba:</strong> dentro de Claude Code, escribe <code>/status</code>. Aparece tu cuenta. Escribe <code>/exit</code> para salir. Ejecutar <code>claude</code> una vez en la terminal también deja configurado el catálogo oficial de plugins de Anthropic, que usarás el domingo.</p>
+<p><strong>Prueba:</strong> dentro de Claude Code, escribe <code>/status</code>. Aparece tu cuenta. Escribe <code>/exit</code> para salir.</p>
 <p><strong>La extensión de VS Code.</strong> En VS Code, abre <strong>Extensions</strong> (el ícono de cuadritos a la izquierda, o ⌘/Ctrl + Shift + X), busca <strong>Claude Code</strong>, publicada por <strong>Anthropic</strong>, e instálala. Abre cualquier archivo: aparece un ícono Spark (✻) arriba a la derecha del editor, y al hacer clic se abre Claude en un panel junto a tus archivos. El panel y la terminal son el mismo Claude. En clases usamos el panel, y la terminal cuando haga falta.</p>
 </section>
 <section id="where-your-projects-live" class="level3">
@@ -300,23 +305,112 @@ git config --global user.email "tu-correo@ejemplo.com"</div></div>
 <p><strong>No</strong> en el Escritorio, en Documentos, iCloud, OneDrive ni Google Drive. Esas carpetas sincronizan y “optimizan” archivos mientras Claude los escribe, y han llegado a borrar proyectos completos. Tu respaldo es GitHub, no la carpeta sincronizada.</p>
 </section>
 </section>
-<section id="a-warm-up-that-saves-time-on-sunday-5-to-10-minutes" class="level2">
-<h2 class="anchored" data-anchor-id="a-warm-up-that-saves-time-on-sunday-5-to-10-minutes">Un calentamiento que ahorra tiempo el domingo (5 a 10 minutos)</h2>
-<p>Treinta notebooks descargando el mismo proyecto web por el wifi de la sala es lento. Descárgalo una vez en tu casa, así el domingo casi todo sale de tu propio notebook. En la terminal, una línea a la vez:</p>
-<div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Mac</div><div class="vc-prompt-b">mkdir -p ~/Proyectos &amp;&amp; cd ~/Proyectos
-npx --yes create-next-app@latest calentamiento --yes</div></div>
-<div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Windows</div><div class="vc-prompt-b">mkdir $HOME\Proyectos -Force; cd $HOME\Proyectos
-npx --yes create-next-app@latest calentamiento --yes</div></div>
-<p>Termina con <em>Success! Created calentamiento</em>. Después puedes borrar esa carpeta; era solo un ensayo.</p>
+<section id="check" class="level2">
+<h2 class="anchored" data-anchor-id="check">Parte 3 · Revisa tu notebook (5 minutos)</h2>
+<p>Pega una línea en la terminal. El verificador solo <strong>lee</strong>: no instala nada y no cambia nada. Muestra ✓ o ✗ para el comando <code>code</code> de VS Code, Git y tu correo de Git, Node.js 22 o superior, y Claude Code, y bajo cada ✗ la única solución que tienes que aplicar. Responde en inglés: basta con mirar los ✓ y los ✗.</p>
+<div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Mac</div><div class="vc-prompt-b">curl -fsSL https://hizocar.github.io/vibe_coding_mba/check.sh | bash</div></div>
+<div class="vc-prompt"><div class="vc-prompt-h">En PowerShell · Windows</div><div class="vc-prompt-b">irm https://hizocar.github.io/vibe_coding_mba/check.ps1 | iex</div></div>
+<p>Después de aplicar una solución, <strong>cierra y vuelve a abrir la terminal</strong> y corre el verificador otra vez: una terminal solo ve los programas que estaban instalados cuando se abrió.</p>
+<section id="the-usual-fixes-on-a-mac" class="level3">
+<h3 class="anchored" data-anchor-id="the-usual-fixes-on-a-mac">Las soluciones habituales en Mac</h3>
+<table class="table">
+<thead>
+<tr class="header">
+<th>El verificador muestra ✗ en</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>code</code></td>
+<td>Abre VS Code, presiona ⌘ + Shift + P, escribe <em>Shell Command: Install ‘code’ command in PATH</em> y presiona Enter.</td>
+</tr>
+<tr class="even">
+<td><code>git</code></td>
+<td>Ejecuta <code>xcode-select --install</code> y acepta la ventana que se abre.</td>
+</tr>
+<tr class="odd">
+<td>Correo de Git</td>
+<td><code>git config --global user.email "el-correo-de-tu-cuenta-de-github"</code></td>
+</tr>
+<tr class="even">
+<td>Node.js</td>
+<td>Instala la versión <strong>LTS</strong> desde <a href="https://nodejs.org">nodejs.org</a> y luego cierra y vuelve a abrir VS Code.</td>
+</tr>
+<tr class="odd">
+<td><code>claude</code>, pero el verificador lo encontró en <code>~/.local/bin</code></td>
+<td>Ejecuta <code>echo 'export PATH="$HOME/.local/bin:$PATH"' &gt;&gt; ~/.zshrc</code> y vuelve a abrir la terminal.</td>
+</tr>
+<tr class="even">
+<td><code>claude</code>, no aparece en ninguna parte</td>
+<td>Corre otra vez el instalador de Claude Code (Parte 2, paso 4) y vuelve a abrir la terminal.</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="the-five-tests" class="level2">
-<h2 class="anchored" data-anchor-id="the-five-tests">Las cinco pruebas</h2>
+<section id="the-usual-fixes-on-windows" class="level3">
+<h3 class="anchored" data-anchor-id="the-usual-fixes-on-windows">Las soluciones habituales en Windows</h3>
+<table class="table">
+<thead>
+<tr class="header">
+<th>El verificador muestra ✗ en</th>
+<th>Solución</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>code</code></td>
+<td>Reinstala VS Code desde <a href="https://code.visualstudio.com">code.visualstudio.com</a> y deja marcada la opción <strong>Add to PATH</strong>.</td>
+</tr>
+<tr class="even">
+<td><code>git</code></td>
+<td>Instálalo desde <a href="https://git-scm.com/download/win">git-scm.com</a> con las opciones por defecto.</td>
+</tr>
+<tr class="odd">
+<td>Correo de Git</td>
+<td><code>git config --global user.email "el-correo-de-tu-cuenta-de-github"</code></td>
+</tr>
+<tr class="even">
+<td>Node.js</td>
+<td>Instala la versión <strong>LTS</strong> desde <a href="https://nodejs.org">nodejs.org</a> y luego cierra y vuelve a abrir VS Code.</td>
+</tr>
+<tr class="odd">
+<td><code>claude</code></td>
+<td>Agrega al PATH la carpeta que muestra el verificador (normalmente <code>%USERPROFILE%\.local\bin</code>): Inicio → <em>Editar las variables de entorno de esta cuenta</em> → <strong>Path</strong> → <strong>Nuevo</strong> → pega → Aceptar. Vuelve a abrir la terminal.</td>
+</tr>
+<tr class="even">
+<td><em>running scripts is disabled on this system</em></td>
+<td><code>Set-ExecutionPolicy -Scope CurrentUser RemoteSigned</code>, responde Y y vuelve a abrir la terminal.</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="rehearsal" class="level2">
+<h2 class="anchored" data-anchor-id="rehearsal">Parte 4 · El ensayo general (20 minutos)</h2>
+<p>Lo más difícil del día 1 es vincular VS Code con GitHub, y GitHub con Vercel. Hazlo una vez en tu casa, con un proyecto de práctica, y el domingo será la segunda vez. Cada paso dice qué deberías ver cuando funcionó.</p>
+<p><strong>1. Crea el proyecto de práctica.</strong> En la terminal, una línea a la vez:</p>
+<div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Mac</div><div class="vc-prompt-b">mkdir -p ~/Proyectos &amp;&amp; cd ~/Proyectos
+npx --yes create-next-app@latest calentamiento --yes
+code ~/Proyectos/calentamiento</div></div>
+<div class="vc-prompt"><div class="vc-prompt-h">En la terminal · Windows</div><div class="vc-prompt-b">mkdir $HOME\Proyectos -Force; cd $HOME\Proyectos
+npx --yes create-next-app@latest calentamiento --yes
+code $HOME\Proyectos\calentamiento</div></div>
+<p><em>Funcionó cuando</em> la terminal dice <em>Success! Created calentamiento</em> y VS Code abre esa carpeta. (La descarga además deja lista tu notebook, así el domingo el wifi de la sala tiene menos trabajo.)</p>
+<p><strong>2. Vincula VS Code con GitHub y sube.</strong> Abre <strong>Source Control</strong> (el ícono de ramas a la izquierda, o Ctrl + Shift + G). Presiona <strong>Publish Branch</strong> y elige <strong>Publish to GitHub private repository</strong>. La primera vez, VS Code dice <em>The extension ‘GitHub’ wants to sign in using GitHub</em>: presiona <strong>Allow</strong>, acepta en el navegador y vuelve a VS Code. Ese inicio de sesión es el vínculo; pasa una vez por notebook.</p>
+<p><em>Funcionó cuando</em> VS Code ofrece <em>Open on GitHub</em>, la página muestra tus archivos con la palabra <strong>Private</strong>, y el ícono <strong>Accounts</strong> (la persona, abajo a la izquierda) muestra tu usuario de GitHub.</p>
+<p><strong>3. Publícalo en Vercel.</strong> Entra a <a href="https://vercel.com/new">vercel.com/new</a>, con tu sesión de GitHub. Elige <strong>Adjust GitHub App Permissions</strong> → <strong>All repositories</strong> → <strong>Save</strong>. De vuelta en vercel.com/new, busca <code>calentamiento</code>, presiona <strong>Import</strong>, no cambies nada y presiona <strong>Deploy</strong>.</p>
+<p><em>Funcionó cuando</em> Vercel muestra <em>Congratulations</em> y una dirección como <code>calentamiento-xyz.vercel.app</code>. Ábrela en tu celular. Guarda el proyecto hasta el día 1; después puedes borrarlo.</p>
+</section>
+<section id="tests" class="level2">
+<h2 class="anchored" data-anchor-id="tests">Las seis pruebas</h2>
 <ul class="vc-checklist" id="setup-tests-es">
-<li><code>code --version</code> muestra un número.</li>
+<li>El verificador muestra ✓ en cada línea.</li>
 <li><code>git config --global user.email</code> muestra el correo de tu cuenta de GitHub.</li>
-<li><code>node -v</code> muestra 22 o superior.</li>
 <li><code>claude</code> abre y, dentro, <code>/status</code> muestra tu cuenta (después <code>/exit</code>).</li>
 <li>En VS Code, el ícono Spark (✻), o <strong>✻ Claude Code</strong> en la barra de estado de abajo, abre el panel de Claude Code.</li>
+<li>VS Code tiene la sesión de GitHub iniciada (ícono Accounts, abajo a la izquierda).</li>
+<li>La dirección de tu ensayo general se abre en tu celular.</li>
 </ul>
 </section>
 <section id="on-a-work-laptop" class="level2">
@@ -329,7 +423,7 @@ npx --yes create-next-app@latest calentamiento --yes</div></div>
 </section>
 <section id="if-you-could-not-finish" class="level2">
 <h2 class="anchored" data-anchor-id="if-you-could-not-finish">Si no alcanzaste a terminar</h2>
-<p>Ven igual al día 1: la revisión de instalación desde las 08:20 es justamente para esto. Si vas a faltar al día 1, escribe antes a <a href="mailto:sebastian.azocarm@usm.cl">sebastian.azocarm@usm.cl</a>. Esta guía no tiene nota.</p>
+<p>Ven igual al día 1: la revisión de instalación desde las 08:20 es justamente para esto. Una clínica de instalación online la semana antes del día 1 ayuda con lo que el verificador no puede arreglar; tu profesor envía la fecha. Si vas a faltar al día 1, escribe antes a <a href="mailto:sebastian.azocarm@usm.cl">sebastian.azocarm@usm.cl</a>. Esta guía no tiene nota.</p>
 
 
 </section>

@@ -366,6 +366,31 @@ code,.mono{font-family:var(--mono);font-size:.86em;letter-spacing:-.01em}
 .lang a[aria-current]{color:var(--ink);font-weight:600;cursor:default;background:transparent}
 .lang i{font-style:normal;opacity:.45}
 @media print{.lang{display:none}}
+
+/* ---------- v2: checker, three moves, walkthrough ---------- */
+.cmds code .os{display:inline-block;min-width:118px;color:var(--muted);font-family:var(--sans);font-weight:600}
+.checker{display:flex;flex-direction:column;gap:30px}
+.checker .cmds code{font-size:21px}
+.checks.two{grid-template-columns:1fr 1fr}
+.moves .node .who{margin-top:auto;padding-top:14px;font-size:21px;color:var(--brass-ink);font-weight:600}
+.moves .node .gw{font-family:var(--mono);font-size:20px;color:var(--muted)}
+.walk{display:grid;grid-template-columns:180px 1fr;gap:56px;align-items:start}
+.walk .wn{font-family:var(--serif);font-weight:600;font-size:190px;line-height:.9;color:var(--brass);font-variant-numeric:lining-nums}
+.walk .wt{display:flex;flex-direction:column;gap:20px}
+.walk .wt b{font-size:50px;font-weight:600;line-height:1.2}
+.walk .wt b .lgi{font-size:.9em;margin-right:12px}
+.walk .wt p{font-size:31px;line-height:1.4;color:var(--muted)}
+.walk .wt p code{font-size:.85em}
+.hands{display:inline-flex;align-items:baseline;gap:14px;align-self:flex-start;background:var(--wash);border:1.5px solid var(--line);border-radius:999px;padding:16px 30px;font-size:28px;line-height:1.35}
+.hands strong{color:var(--accent);font-weight:600;white-space:nowrap}
+.portrait .walk{grid-template-columns:1fr;gap:18px}
+.portrait .walk .wn{font-size:96px}
+.portrait .hands{border-radius:22px}
+.portrait .checks.two{grid-template-columns:1fr}
+.portrait .checker .cmds code{white-space:normal;overflow-wrap:anywhere;text-overflow:clip}
+.check .lgi + .lgi{margin-left:-12px}
+.portrait .walk .wt b{font-size:36px}
+.portrait .walk .wt p{font-size:26px}
 </style>
 </head>
 <body>
@@ -412,11 +437,11 @@ code,.mono{font-family:var(--mono);font-size:.86em;letter-spacing:-.01em}
   <h2 class="t b">Three blocks: understand, build, ship</h2>
   <div class="body">
     <div class="tl">
-      <div class="seg gf" style="--m:120"><span class="time">08:00–10:00</span><b>Set up and how it works</b><ul><li>Live demo</li><li>Five setup checks</li><li>How a model and an agent work</li></ul></div>
+      <div class="seg gf" style="--m:120"><span class="time">08:00–10:00</span><b>Set up and how it works</b><ul><li>Live demo</li><li>The checker says ✓</li><li>How a model and an agent work</li></ul></div>
       <div class="seg brk gf" style="--m:15"><span>Coffee</span></div>
-      <div class="seg is-key gf" style="--m:120"><span class="time">10:15–12:15</span><b>Build your web</b><ul><li>Lab 1: your idea, live on localhost</li><li>Skills and memory</li></ul></div>
+      <div class="seg is-key gf" style="--m:120"><span class="time">10:15–12:15</span><b>Build your web</b><ul><li>Lab 1: your idea, live on localhost</li><li>Your skill and the project's memory</li></ul></div>
       <div class="seg brk gf" style="--m:15"><span>Coffee</span></div>
-      <div class="seg gf" style="--m:120"><span class="time">12:30–14:30</span><b>Ship it</b><ul><li>Publish to a public URL</li><li>An HTML deck in five minutes</li><li>Your own skill, then pitches</li></ul></div>
+      <div class="seg gf" style="--m:120"><span class="time">12:30–14:30</span><b>Ship it</b><ul><li>Publish, all together</li><li>An HTML deck in five minutes</li><li>Sixty-second pitches</li></ul></div>
     </div>
   </div>
 </section>
@@ -433,18 +458,18 @@ code,.mono{font-family:var(--mono);font-size:.86em;letter-spacing:-.01em}
 </section>
 
 <!-- 5 -->
-<section class="s" data-title="Five checks" data-step="100">
-  <h2 class="t b">Five checks before anyone builds</h2>
+<section class="s" data-title="Checker" data-step="110">
+  <h2 class="t b">Your laptop is ready when every line says ✓</h2>
   <div class="body">
-    <div class="checks">
-      <div class="check b"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="15"/><path class="draw" pathLength="1" d="M10 17.5l4.6 4.6L24.5 12"/></svg><code>code --version</code><svg class="lgi c-vscode" aria-hidden="true"><use href="#lg-vscode"/></svg></div>
-      <div class="check b"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="15"/><path class="draw" pathLength="1" d="M10 17.5l4.6 4.6L24.5 12"/></svg><code>git config --global user.email</code><svg class="lgi c-git" aria-hidden="true"><use href="#lg-git"/></svg></div>
-      <div class="check b"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="15"/><path class="draw" pathLength="1" d="M10 17.5l4.6 4.6L24.5 12"/></svg><code>node -v</code><svg class="lgi c-node" aria-hidden="true"><use href="#lg-node"/></svg></div>
-      <div class="check b"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="15"/><path class="draw" pathLength="1" d="M10 17.5l4.6 4.6L24.5 12"/></svg><span><code>claude</code>, then <code>/status</code></span><svg class="lgi c-claude" aria-hidden="true"><use href="#lg-claude"/></svg></div>
-      <div class="check b"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="15"/><path class="draw" pathLength="1" d="M10 17.5l4.6 4.6L24.5 12"/></svg><span>The ✻ Claude Code panel opens in VS Code</span><svg class="lgi c-vscode" aria-hidden="true"><use href="#lg-vscode"/></svg></div>
+    <div class="checker">
+      <div class="cmds b"><code><span class="os">Mac</span>curl -fsSL https://hizocar.github.io/vibe_coding_mba/check.sh | bash</code><code><span class="os">Windows</span>irm https://hizocar.github.io/vibe_coding_mba/check.ps1 | iex</code></div>
+      <div class="checks two">
+        <div class="check b"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="15"/><path class="draw" pathLength="1" d="M10 17.5l4.6 4.6L24.5 12"/></svg><span>Every line ✓: code, git, Node, claude</span><svg class="lgi c-vscode" aria-hidden="true"><use href="#lg-vscode"/></svg><svg class="lgi c-git" aria-hidden="true"><use href="#lg-git"/></svg><svg class="lgi c-node" aria-hidden="true"><use href="#lg-node"/></svg><svg class="lgi c-claude" aria-hidden="true"><use href="#lg-claude"/></svg></div>
+        <div class="check b"><svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="15"/><path class="draw" pathLength="1" d="M10 17.5l4.6 4.6L24.5 12"/></svg><span>Dress rehearsal done: GitHub and Vercel linked</span><svg class="lgi c-github" aria-hidden="true"><use href="#lg-github"/></svg><svg class="lgi c-vercel" aria-hidden="true"><use href="#lg-vercel"/></svg></div>
+      </div>
     </div>
   </div>
-  <p class="sub b">Stuck? Ask your neighbor first, then me. We start together.</p>
+  <p class="sub b">A ✗ comes with its fix. Stuck? Ask your neighbor first, then me.</p>
 </section>
 
 <!-- 6 -->
@@ -664,7 +689,7 @@ code,.mono{font-family:var(--mono);font-size:.86em;letter-spacing:-.01em}
     </div>
   </div>
   <div class="lines">
-    <p class="b">Then one change at a time, and look after each one. Not on Desktop, iCloud or OneDrive.</p>
+    <p class="b">Then one change at a time, and look after each one. Last: <span class="k">“Save a version called ‘first version’.”</span></p>
   </div>
 </section>
 
@@ -686,23 +711,34 @@ code,.mono{font-family:var(--mono);font-size:.86em;letter-spacing:-.01em}
   <div class="body">
     <div class="split">
       <div style="display:flex;flex-direction:column;gap:46px">
-        <p class="ask b">“Redesign my home page so it feels premium.”</p>
-        <div class="shelf b" aria-label="Installed skills; frontend-design is picked">
-          <div class="book">skill-creator</div>
-          <div class="book is-key">frontend-design</div>
+        <p class="ask b">“Redesign my home page using my-brand.”</p>
+        <div class="shelf b" aria-label="Skills on the shelf; my-brand is picked">
+          <div class="book">frontend-design</div>
+          <div class="book is-key">my-brand</div>
           <div class="book">vercel</div>
-          <div class="book">my-brand</div>
+          <div class="book">supabase</div>
         </div>
       </div>
       <div class="lines">
         <p class="b">Each skill waits on the shelf. Claude reads one only when your request needs it.</p>
-        <p class="b" style="font-size:22px;color:var(--muted)">In the VS Code terminal, one line at a time:</p><div class="cmds b"><code>claude</code><code>/plugin install frontend-design@claude-plugins-official</code><code>/exit</code></div>
+        <p class="b">Today you write your own. <span class="k">Claude creates the file: no plugins to install.</span></p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- 21 -->
+<section class="s" data-title="Your own skill">
+  <h2 class="t b">Your own skill: my-brand</h2>
+  <div class="body">
+    <div class="prompt b"><span class="who">Paste in Claude Code, with your own colors</span><button class="copy" data-copy="p-skill">Copy</button><span id="p-skill">Create a personal skill called my-brand in ~/.claude/skills/my-brand/SKILL.md. Write it directly, without plugins. It holds my colors (#XXXXXX, #XXXXXX), my fonts and the tone of my texts: close, no jargon. Its description must say to use it whenever I ask for a page, a slide or a text for my project. Show me the file when you finish.</span></div>
+  </div>
+  <div class="lines">
+    <p class="b">Then use it: <span class="k">“Redesign my home page using my-brand. First propose two directions and wait for me to choose.”</span></p>
+  </div>
+</section>
+
+<!-- 22 -->
 <section class="s" data-title="CLAUDE.md">
   <h2 class="t b">CLAUDE.md is the project's memory</h2>
   <div class="body">
@@ -727,39 +763,114 @@ Catalog and a waitlist for the weekly menu.
   </div>
 </section>
 
-<!-- 22 -->
-<section class="s" data-title="Publish" data-step="110">
-  <h2 class="t b">Publishing is four steps, from your desk to the street</h2>
+<!-- 23 -->
+<section class="s" data-title="Three moves" data-step="120">
+  <h2 class="t b">Three moves take your web to the street</h2>
   <div class="body">
-    <div class="flow">
-      <div class="node b"><svg class="lgi c-git" aria-hidden="true"><use href="#lg-git"/></svg><b>Commit</b><span>save a named version</span></div>
+    <div class="flow moves">
+      <div class="node b"><svg class="lgi c-claude" aria-hidden="true"><use href="#lg-claude"/></svg><b>Save a version</b><span class="gw">commit</span><span>A photo of the project, kept on your laptop.</span><span class="who">Claude does it</span></div>
       <div class="arr fx"><svg viewBox="0 0 52 24"><path class="draw" pathLength="1" d="M2 12h46M38 3l10 9-10 9"/></svg></div>
-      <div class="node b"><svg class="lgi c-github" aria-hidden="true"><use href="#lg-github"/></svg><b>Push</b><span>to a private GitHub repository</span></div>
+      <div class="node b"><svg class="lgi c-github" aria-hidden="true"><use href="#lg-github"/></svg><b>Upload</b><span class="gw">push</span><span>The photo goes to GitHub, your private drive with history.</span><span class="who">You: one button</span></div>
       <div class="arr fx"><svg viewBox="0 0 52 24"><path class="draw" pathLength="1" d="M2 12h46M38 3l10 9-10 9"/></svg></div>
-      <div class="node b"><svg class="lgi c-vercel" aria-hidden="true"><use href="#lg-vercel"/></svg><b>Import</b><span>at vercel.com/new, once</span></div>
-      <div class="arr fx"><svg viewBox="0 0 52 24"><path class="draw" pathLength="1" d="M2 12h46M38 3l10 9-10 9"/></svg></div>
-      <div class="node is-key b"><b>Open</b><span>your URL, on your phone</span></div>
+      <div class="node is-key b"><svg class="lgi c-vercel" aria-hidden="true"><use href="#lg-vercel"/></svg><b>Publish</b><span class="gw">deploy</span><span>Vercel sees it and updates your web in about a minute.</span><span class="who">Automatic</span></div>
     </div>
   </div>
   <div class="lines">
-    <p class="b"><span class="k">What is live is in GitHub.</span> Every push to main publishes again.</p>
-  </div>
-</section>
-
-<!-- 23 -->
-<section class="s" data-title="Publish, click by click" data-step="130">
-  <h2 class="t b">Publish, click by click</h2>
-  <div class="body">
-    <div class="keys steps">
-      <div class="krow b"><div class="kk"><span class="kbd">1</span></div><div><b><svg class="lgi c-claude" aria-hidden="true"><use href="#lg-claude"/></svg>Ask Claude to check</b><span>“No keys, no .env files, everything committed. Do not push.”</span></div></div>
-      <div class="krow b"><div class="kk"><span class="kbd">2</span></div><div><b><svg class="lgi c-vscode" aria-hidden="true"><use href="#lg-vscode"/></svg><svg class="lgi c-github" aria-hidden="true"><use href="#lg-github"/></svg>Source Control → Publish Branch</b><span>Choose “Publish to GitHub private repository”.</span></div></div>
-      <div class="krow b"><div class="kk"><span class="kbd">3</span></div><div><b><svg class="lgi c-vercel" aria-hidden="true"><use href="#lg-vercel"/></svg>vercel.com/new → Import → Deploy</b><span>Change nothing. Repository missing? Adjust GitHub App Permissions.</span></div></div>
-      <div class="krow b"><div class="kk"><span class="kbd">4</span></div><div><b>Open it on your phone</b><span>Then one change, commit, Sync Changes: it publishes itself.</span></div></div>
-    </div>
+    <p class="b"><span class="k">What is live is in GitHub.</span> The button is Publish Branch the first time, Sync Changes after.</p>
   </div>
 </section>
 
 <!-- 24 -->
+<section class="s" data-title="Publish 1 of 6" data-step="140">
+  <p class="k b" style="font-size:24px;letter-spacing:.02em;color:var(--muted)">Publish, all together · step 1 of 6</p>
+  <div class="body">
+    <div class="walk">
+      <div class="wn b">1</div>
+      <div class="wt">
+        <b class="b"><svg class="lgi c-claude" aria-hidden="true"><use href="#lg-claude"/></svg>Save a version</b>
+        <p class="b">Ask Claude: “Check that nothing I am about to upload contains keys, passwords or .env files, and save a version with everything. Do not upload.”</p>
+        <div class="hands b"><strong>Hands up</strong><span>when you see Claude say the version is saved.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 25 -->
+<section class="s" data-title="Publish 2 of 6" data-step="140">
+  <p class="k b" style="font-size:24px;letter-spacing:.02em;color:var(--muted)">Publish, all together · step 2 of 6</p>
+  <div class="body">
+    <div class="walk">
+      <div class="wn b">2</div>
+      <div class="wt">
+        <b class="b"><svg class="lgi c-vscode" aria-hidden="true"><use href="#lg-vscode"/></svg><svg class="lgi c-github" aria-hidden="true"><use href="#lg-github"/></svg>Upload to GitHub</b>
+        <p class="b">VS Code: <b style="font-size:inherit;display:inline">Source Control</b> (the branch icon) → <b style="font-size:inherit;display:inline">Publish Branch</b> → “Publish to GitHub private repository”.</p>
+        <div class="hands b"><strong>Hands up</strong><span>when you see your repository on github.com, marked Private.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 26 -->
+<section class="s" data-title="Publish 3 of 6" data-step="140">
+  <p class="k b" style="font-size:24px;letter-spacing:.02em;color:var(--muted)">Publish, all together · step 3 of 6</p>
+  <div class="body">
+    <div class="walk">
+      <div class="wn b">3</div>
+      <div class="wt">
+        <b class="b"><svg class="lgi c-vercel" aria-hidden="true"><use href="#lg-vercel"/></svg>Import it in Vercel</b>
+        <p class="b">Open vercel.com/new and press <b style="font-size:inherit;display:inline">Import</b> next to your repository. Not listed? <b style="font-size:inherit;display:inline">Adjust GitHub App Permissions</b> → All repositories.</p>
+        <div class="hands b"><strong>Hands up</strong><span>when you see the <b style="font-size:inherit;display:inline">Deploy</b> button.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 27 -->
+<section class="s" data-title="Publish 4 of 6" data-step="140">
+  <p class="k b" style="font-size:24px;letter-spacing:.02em;color:var(--muted)">Publish, all together · step 4 of 6</p>
+  <div class="body">
+    <div class="walk">
+      <div class="wn b">4</div>
+      <div class="wt">
+        <b class="b"><svg class="lgi c-vercel" aria-hidden="true"><use href="#lg-vercel"/></svg>Deploy</b>
+        <p class="b">Change nothing. Press <b style="font-size:inherit;display:inline">Deploy</b> and wait one or two minutes.</p>
+        <div class="hands b"><strong>Hands up</strong><span>when you see “Congratulations!” and a picture of your web.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 28 -->
+<section class="s" data-title="Publish 5 of 6" data-step="140">
+  <p class="k b" style="font-size:24px;letter-spacing:.02em;color:var(--muted)">Publish, all together · step 5 of 6</p>
+  <div class="body">
+    <div class="walk">
+      <div class="wn b">5</div>
+      <div class="wt">
+        <b class="b">Open it on your phone</b>
+        <p class="b">Copy the address that ends in <code>.vercel.app</code>, send it to yourself and open it.</p>
+        <div class="hands b"><strong>Hands up</strong><span>when you see your web on your phone.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 29 -->
+<section class="s" data-title="Publish 6 of 6" data-step="140">
+  <p class="k b" style="font-size:24px;letter-spacing:.02em;color:var(--muted)">Publish, all together · step 6 of 6</p>
+  <div class="body">
+    <div class="walk">
+      <div class="wn b">6</div>
+      <div class="wt">
+        <b class="b"><svg class="lgi c-claude" aria-hidden="true"><use href="#lg-claude"/></svg><svg class="lgi c-github" aria-hidden="true"><use href="#lg-github"/></svg><svg class="lgi c-vercel" aria-hidden="true"><use href="#lg-vercel"/></svg>One change publishes itself</b>
+        <p class="b">Ask Claude for one small change. “Save a version.” Then <b style="font-size:inherit;display:inline">Sync Changes</b> in Source Control. Wait a minute and reload on your phone.</p>
+        <div class="hands b"><strong>Hands up</strong><span>when you see the change on your phone.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 30 -->
 <section class="s" data-title="This deck is HTML" data-step="120">
   <h2 class="t b">This deck is a single HTML file</h2>
   <div class="body">
@@ -775,29 +886,18 @@ Catalog and a waitlist for the weekly menu.
   <p class="sub b">Yours takes five minutes, and publishes with your web.</p>
 </section>
 
-<!-- 25 -->
+<!-- 31 -->
 <section class="s" data-title="Your deck">
   <h2 class="t b">Your deck in five minutes</h2>
   <div class="body">
     <div class="prompt big b"><span class="who">Paste in Claude Code, inside your project</span><button class="copy" data-copy="p-deck">Copy</button><span id="p-deck">Create a 6-slide HTML presentation about my project in a single file, public/slides.html. Slides: the problem, who it is for, what my web does, how it works, why now, what I need. One idea per slide, large type, my site's colors, arrow keys to move, works on a phone. No external libraries.</span></div>
   </div>
   <div class="lines">
-    <p class="b">Then open <code>localhost:3000/slides.html</code>. Commit and push: it is live at your URL too.</p>
+    <p class="b">It uses my-brand by itself. Open <code>localhost:3000/slides.html</code>, save a version, Sync Changes: it is live at your URL too.</p>
   </div>
 </section>
 
-<!-- 26 -->
-<section class="s" data-title="Your own skill">
-  <h2 class="t b">Your own skill: my-brand</h2>
-  <div class="body">
-    <div class="prompt big b"><span class="who">Paste in Claude Code, with your own colors</span><button class="copy" data-copy="p-skill">Copy</button><span id="p-skill">Use skill-creator to create a personal skill called my-brand with my colors (#XXXXXX, #XXXXXX), my fonts, and the tone of my texts: close, no jargon. Its description must say to use it whenever I ask for a page, a slide or a text for my project. Save it in ~/.claude/skills/my-brand, not inside this project. No test cases or evals: just write the SKILL.md.</span></div>
-  </div>
-  <div class="lines">
-    <p class="b">Test it in a new conversation: “Make me a one-page price list for my project.” No colors, no tone. Does it come out in your brand?</p>
-  </div>
-</section>
-
-<!-- 27 -->
+<!-- 32 -->
 <section class="s" data-title="Pitch" data-step="110">
   <h2 class="t b">Sixty seconds: your problem, your web, your ask</h2>
   <div class="body">
@@ -815,7 +915,7 @@ Catalog and a waitlist for the weekly menu.
   <p class="sub b">Volunteers, with your own deck on the screen.</p>
 </section>
 
-<!-- 28 -->
+<!-- 33 -->
 <section class="s" data-title="Days 2 and 3" data-step="120">
   <h2 class="t b">Next: from a web page to a working app</h2>
   <div class="body">
@@ -828,7 +928,7 @@ Catalog and a waitlist for the weekly menu.
   </div>
 </section>
 
-<!-- 29 -->
+<!-- 34 -->
 <section class="s" data-title="Homework" data-step="110">
   <h2 class="t b">Before Day 2</h2>
   <div class="body">
@@ -836,7 +936,7 @@ Catalog and a waitlist for the weekly menu.
       <div class="card b"><h3>M1 · your app idea on one page</h3><p class="due">Due Sunday 13 December 2026, 23:59</p>
         <ol><li>Who has the problem, and the pain with a number</li><li>What the app does, and how you will know it works</li><li>Three user stories, with acceptance criteria</li><li>Links to your published web and deck</li></ol></div>
       <div class="card b"><h3><svg class="lgi c-supabase" aria-hidden="true"><use href="#lg-supabase"/></svg> Create a Supabase account</h3><p>By Sunday 10 January, with GitHub. On Day 2 Claude connects to it.</p>
-        <h3 style="margin-top:26px">Keep shipping</h3><p>One small change a week, committed and pushed.</p></div>
+        <h3 style="margin-top:26px">Catch up at home · 20 min</h3><p>No skill yet? Create my-brand with the prompt, use it once, save a version, Sync Changes.</p></div>
     </div>
   </div>
 </section>

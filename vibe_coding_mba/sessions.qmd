@@ -13,7 +13,7 @@ The course runs on one Sunday in November and one weekend in January, with seven
 ## Day 1, Sunday 29 November 2026
 
 ```{=html}
-<div class="vc-daybar" data-start="08:00" data-current="*" data-blocks="Class 1 · welcome, setup check, how it works:120|Coffee break:15|Class 1 · lab: your web, then skills:120|Coffee break:15|Class 1 · publish, HTML deck, your skill, pitch:120"></div>
+<div class="vc-daybar" data-start="08:00" data-current="*" data-blocks="Class 1 · welcome, setup check, how it works:120|Coffee break:15|Class 1 · lab: your web, then your skill:120|Coffee break:15|Class 1 · publish together, HTML deck, pitch:120"></div>
 ```
 
 ### Class 1. Your first web with Claude Code
@@ -22,20 +22,20 @@ Class page: [Class 1 · Your first web with Claude Code](class1.html) · Slides:
 
 **Build goal.** Every student, on their own idea: a web live at a public address, a six-slide HTML deck published with it, and a personal skill that keeps their brand.
 
-**Before Day 1.** The [setup guide](setup.html), about 45 minutes: a Claude Pro plan (paid by each student), GitHub and Vercel accounts, VS Code, Git, Node.js and Claude Code installed, and five lines about your idea. Bring the laptop and its charger.
+**Before Day 1.** The [setup guide](setup.html), about an hour at home: a Claude Pro plan (paid by each student), GitHub and Vercel accounts, VS Code, Git, Node.js and Claude Code installed, the checker showing ✓ everywhere, the dress rehearsal published on Vercel, and five lines about your idea. Bring the laptop and its charger.
 
-**08:00 to 10:00.** Live demo: a page from an empty folder to a phone in about ten minutes (20). Setup check: the five tests pass on every laptop (40). How it works, with three short tries in Claude Code: what a model does, tokens and the usage limit, the context window, chat versus agent, a good request, plan mode and permissions (60).
+**08:00 to 10:00.** Live demo: a page from an empty folder to a phone in about ten minutes (20). Setup check: the checker shows ✓ and the dress rehearsal opens on every phone (40). How it works, with three short tries in Claude Code: what a model does, tokens and the usage limit, the context window, chat versus agent, a good request, plan mode and permissions (60).
 
-**10:15 to 12:15.** Lab 1, your web: brief, plan mode, build, localhost, one change at a time, going back with rewind, a first commit (75). Skills and memory: the frontend-design plugin from the official catalog, a redesign with it, CLAUDE.md with `/init` (45).
+**10:15 to 12:15.** Lab 1, your web: brief, plan mode, build, localhost, one change at a time, going back with rewind, a first saved version (75). Your skill and the project's memory: `my-brand` written by Claude, a redesign that uses it, CLAUDE.md with `/init` (45).
 
-**12:30 to 14:30.** Publish: a private GitHub repository, an import in Vercel, the address open on a phone, a change that publishes itself (45). An HTML deck in five minutes, saved in the project and published with it (15). Your own skill, `my-brand`, created with skill-creator and tested in a clean conversation (35). Sixty-second pitches with the deck, what comes on Days 2 and 3, and M1 explained (25).
+**12:30 to 14:30.** Publish, all together and step by step, in pairs: Claude saves a version, Publish Branch to a private GitHub repository, an import in Vercel, the address open on a phone, one change that publishes itself after Sync Changes (75). An HTML deck in five minutes, in your brand, published with your web (15). Sixty-second pitches with the deck, what comes on Days 2 and 3, and M1 explained (30).
 
 ## Between the days, 30 November 2026 to 15 January 2027
 
 | By | What | Who |
 |---|---|---|
 | Sunday 13 December 2026, 23:59 | **M1.** Problem brief and product specification. Written feedback comes back before Day 2. | Individual |
-| Sunday 10 January 2027 | The five tests of the setup guide still pass, your Claude Pro plan is active, and your free Supabase account exists. | Individual |
+| Sunday 10 January 2027 | The six tests of the setup guide still pass, your Claude Pro plan is active, and your free Supabase account exists. | Individual |
 
 Questions go to the course channel or to [sebastian.azocarm@usm.cl](mailto:sebastian.azocarm@usm.cl).
 

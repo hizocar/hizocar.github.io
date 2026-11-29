@@ -214,11 +214,23 @@ body.quarto-dark .lg-vscode { --lg-c: #3ea6f0; }
 .d1-scope .lab { font-size: 0.78rem; color: var(--hz-muted); margin: 0 0 0.3rem; }
 .d1-scope .lab b { color: var(--hz-ink); }
 
+/* ---------- Three moves: save a version, upload, publish ---------- */
+.d1-moves { display: flex; align-items: stretch; gap: 0.45rem; }
+.d1-move { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 0.3rem; }
+.d1-move.is-key { border-color: var(--hz-accent); }
+.d1-move .ic .lg { font-size: 1.5rem; }
+.d1-move .w { margin: 0.15rem 0 0; font-family: var(--hz-serif); font-size: 1.45rem; font-weight: 600; color: var(--hz-ink); line-height: 1.1; font-variant-numeric: lining-nums; }
+.d1-move .g { font-family: var(--hz-mono); font-size: 0.76rem; color: var(--hz-muted); }
+.d1-move .who { margin-top: auto; padding-top: 0.45rem; border-top: 1px solid var(--hz-line); color: var(--hz-ink); font-size: 0.82rem; }
+.d1-move .who b { color: var(--hz-accent); }
+
 /* ---------- Phone ---------- */
 @media (max-width: 640px) {
   .d1 { padding: 0.9rem 0.85rem; }
   .d1-leave, .d1-path { grid-template-columns: minmax(0, 1fr); }
   .d1-pieces { flex-direction: column; }
+  .d1-moves { flex-direction: column; }
+  .d1-moves .d1-arrow { transform: rotate(90deg); align-self: flex-start; margin-left: 1rem; }
   .d1-pieces .d1-arrow { transform: rotate(90deg); align-self: flex-start; margin-left: 1rem; }
   .d1-piece { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 0.3rem 0.6rem; }
   .d1-piece p:not(.d1-h) { flex-basis: 100%; }

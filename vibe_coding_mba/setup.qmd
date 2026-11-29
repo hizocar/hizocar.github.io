@@ -1,19 +1,21 @@
 ---
 title: "Setup guide"
-subtitle: "Three accounts, four programs, five tests. About 45 minutes, before Sunday 29 November. No programming required."
+subtitle: "Three accounts, four programs, one checker and a dress rehearsal. About an hour, at home, before Day 1. No programming required."
 lang: en
 css:
   - assets/vc.css
   - assets/day1.css
 resources:
   - assets/logos/*.svg
+  - check.sh
+  - check.ps1
 include-after-body:
   text: |
     <script src="https://cdn.jsdelivr.net/npm/motion@12.23.12/dist/motion.js"></script>
     <script src="assets/vc-core.js"></script>
 ---
 
-Do this at home, before Day 1. If you arrive with the accounts created and the programs installed, Day 1 goes to building instead of waiting for confirmation emails. If something fails, come anyway: from 08:20 to 09:00 on Day 1 there is a setup check, and neighbors help neighbors.
+Do this at home, before Day 1. If you arrive with the programs installed, the checker showing ✓ everywhere, and your dress rehearsal published, Day 1 goes to building instead of installing. If something fails, come anyway: from 08:20 to 09:00 on Day 1 there is a setup check, and neighbors help neighbors.
 
 **Golden rule.** If a command answers with an error in red, do not continue to the next step. Copy the whole error and bring it to class, or paste it into [claude.ai](https://claude.ai) with: *"What does this mean and how do I fix it on Mac / Windows?"*
 
@@ -91,7 +93,7 @@ Go to [nodejs.org](https://nodejs.org), download the **LTS** version (the recomm
 
 Close and reopen the terminal, then type `claude`. The first time, it asks you to sign in: choose your **Claude account (Pro or higher)**, accept in the browser, and come back to the terminal.
 
-**Test:** inside Claude Code, type `/status`. Your account appears. Type `/exit` to leave. Running `claude` once in the terminal also sets up Anthropic's official plugin catalog, which you use on Sunday.
+**Test:** inside Claude Code, type `/status`. Your account appears. Type `/exit` to leave. 
 
 **The VS Code extension.** In VS Code, open **Extensions** (the squares icon on the left, or ⌘/Ctrl + Shift + X), search for **Claude Code** published by **Anthropic**, and install it. Open any file: a Spark icon (✻) appears at the top right of the editor, and clicking it opens Claude in a panel next to your files. The panel and the terminal are the same Claude. In class we use the panel, and the terminal when we need it.
 
@@ -101,28 +103,74 @@ Create a folder called **Proyectos** in your user folder: `/Users/your-name/Proy
 
 **Not** on the Desktop, in Documents, iCloud, OneDrive or Google Drive. Those folders sync and "optimize" files while Claude is writing them, and they have deleted whole projects. Your backup is GitHub, not the sync folder.
 
-## A warm-up that saves time on Sunday (5 to 10 minutes)
+## Part 3 · Check your laptop (5 minutes) {#check}
 
-Thirty laptops downloading the same web project on the room's wifi is slow. Download it once at home, so that on Sunday most of it comes from your laptop. In the terminal, one line at a time:
+Paste one line in the terminal. The checker only **reads**: it installs nothing and changes nothing. It prints ✓ or ✗ for VS Code's `code` command, Git and your Git email, Node.js 22 or higher, and Claude Code, and under each ✗ the one fix to apply.
+
+```{=html}
+<div class="vc-prompt"><div class="vc-prompt-h">In the terminal · Mac</div><div class="vc-prompt-b">curl -fsSL https://hizocar.github.io/vibe_coding_mba/check.sh | bash</div></div>
+<div class="vc-prompt"><div class="vc-prompt-h">In PowerShell · Windows</div><div class="vc-prompt-b">irm https://hizocar.github.io/vibe_coding_mba/check.ps1 | iex</div></div>
+```
+
+After applying a fix, **close and reopen the terminal** and run the checker again: a terminal only sees programs that were installed before it opened.
+
+### The usual fixes on a Mac
+
+| The checker says ✗ for | Fix |
+|---|---|
+| `code` | Open VS Code, press ⌘ + Shift + P, type *Shell Command: Install 'code' command in PATH*, press Enter. |
+| `git` | Run `xcode-select --install` and accept the window that opens. |
+| Git email | `git config --global user.email "the-email-of-your-github-account"` |
+| Node.js | Install the **LTS** version from [nodejs.org](https://nodejs.org), then close and reopen VS Code. |
+| `claude`, but the checker found it in `~/.local/bin` | Run `echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.zshrc`, then reopen the terminal. |
+| `claude`, not found at all | Run the Claude Code installer again (Part 2, step 4), then reopen the terminal. |
+
+### The usual fixes on Windows
+
+| The checker says ✗ for | Fix |
+|---|---|
+| `code` | Reinstall VS Code from [code.visualstudio.com](https://code.visualstudio.com) and keep the option **Add to PATH** ticked. |
+| `git` | Install from [git-scm.com](https://git-scm.com/download/win) with the default options. |
+| Git email | `git config --global user.email "the-email-of-your-github-account"` |
+| Node.js | Install the **LTS** version from [nodejs.org](https://nodejs.org), then close and reopen VS Code. |
+| `claude` | Add the folder the checker prints (usually `%USERPROFILE%\.local\bin`) to your PATH: Start → *Edit environment variables for your account* → **Path** → **New** → paste → OK. Reopen the terminal. |
+| *running scripts is disabled on this system* | `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`, answer Y, reopen the terminal. |
+
+## Part 4 · The dress rehearsal (20 minutes) {#rehearsal}
+
+The hardest part of Day 1 is linking VS Code with GitHub and GitHub with Vercel. Do it once at home, with a practice project, and on Sunday it is the second time. Each step says what you should see when it worked.
+
+**1. Create the practice project.** In the terminal, one line at a time:
 
 ```{=html}
 <div class="vc-prompt"><div class="vc-prompt-h">In the terminal · Mac</div><div class="vc-prompt-b">mkdir -p ~/Proyectos && cd ~/Proyectos
-npx --yes create-next-app@latest calentamiento --yes</div></div>
+npx --yes create-next-app@latest calentamiento --yes
+code ~/Proyectos/calentamiento</div></div>
 <div class="vc-prompt"><div class="vc-prompt-h">In the terminal · Windows</div><div class="vc-prompt-b">mkdir $HOME\Proyectos -Force; cd $HOME\Proyectos
-npx --yes create-next-app@latest calentamiento --yes</div></div>
+npx --yes create-next-app@latest calentamiento --yes
+code $HOME\Proyectos\calentamiento</div></div>
 ```
 
-It ends with *Success! Created calentamiento*. You can delete that folder afterwards; it was only a rehearsal.
+*It worked when* the terminal says *Success! Created calentamiento* and VS Code opens that folder. (The download also warms up your laptop, so on Sunday the room's wifi has less to do.)
 
-## The five tests
+**2. Link VS Code with GitHub and upload.** Open **Source Control** (the branch icon on the left, or Ctrl + Shift + G). Press **Publish Branch** and choose **Publish to GitHub private repository**. The first time, VS Code says *The extension 'GitHub' wants to sign in using GitHub*: press **Allow**, accept in the browser, and come back to VS Code. This sign-in is the link; it happens once per laptop.
+
+*It worked when* VS Code offers *Open on GitHub*, the page shows your files with the word **Private**, and the **Accounts** icon (the person, bottom left) shows your GitHub user.
+
+**3. Publish it on Vercel.** Go to [vercel.com/new](https://vercel.com/new), signed in with GitHub. Choose **Adjust GitHub App Permissions** → **All repositories** → **Save**. Back on vercel.com/new, find `calentamiento`, press **Import**, change nothing, press **Deploy**.
+
+*It worked when* Vercel shows *Congratulations* and an address like `calentamiento-xyz.vercel.app`. Open it on your phone. Keep the project until Day 1; you can delete it afterwards.
+
+## The six tests {#tests}
 
 ```{=html}
 <ul class="vc-checklist" id="setup-tests">
-<li><code>code --version</code> shows a number.</li>
+<li>The checker shows ✓ on every line.</li>
 <li><code>git config --global user.email</code> shows the email of your GitHub account.</li>
-<li><code>node -v</code> shows 22 or higher.</li>
 <li><code>claude</code> opens, and inside it <code>/status</code> shows your account (then <code>/exit</code>).</li>
 <li>In VS Code, the Spark icon (✻), or <strong>✻ Claude Code</strong> in the status bar at the bottom, opens the Claude Code panel.</li>
+<li>VS Code is signed in to GitHub (Accounts icon, bottom left).</li>
+<li>The address of your dress rehearsal opens on your phone.</li>
 </ul>
 ```
 
@@ -136,4 +184,4 @@ By Sunday 10 January 2027, create a free <i class="lg lg-supabase" aria-hidden="
 
 ## If you could not finish
 
-Come to Day 1 anyway: the setup check from 08:20 is for exactly this. If you will miss Day 1, write to [sebastian.azocarm@usm.cl](mailto:sebastian.azocarm@usm.cl) before it. Nobody is graded on this guide.
+Come to Day 1 anyway: the setup check from 08:20 is for exactly this. An online setup clinic the week before Day 1 helps with what the checker cannot fix; your instructor sends the date. If you will miss Day 1, write to [sebastian.azocarm@usm.cl](mailto:sebastian.azocarm@usm.cl) before it. Nobody is graded on this guide.
