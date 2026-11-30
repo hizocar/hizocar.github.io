@@ -545,6 +545,8 @@ Open `http://localhost:3000/slides.html`. Fix the one slide you like least with 
 
 ## Before Day 2
 
+**First, the Class 1 survey (3 minutes, anonymous, until Sunday 6 December).** Tell us how far you got and what to change: [answer the survey](survey.html).
+
 ```{=html}
 <div class="vc-lab">
 <p class="vc-lab-t">Catch up at home (20 min)</p>

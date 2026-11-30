@@ -5,7 +5,7 @@
   "use strict";
   const ES = /^es/i.test(document.documentElement.lang || "");
   // pages with a Spanish twin
-  const TWINS = ["index", "sessions", "classes", "class1", "setup"];
+  const TWINS = ["index", "sessions", "classes", "class1", "setup", "survey"];
   const LINKS = [
     ["index", "Overview", "Inicio"],
     ["sessions", "Schedule", "Calendario"],

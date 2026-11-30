@@ -115,6 +115,7 @@ include-after-body:
     <li><a href="classes-es.html">Clases</a><span>Páginas de cada clase con visualizaciones, preguntas de práctica y el laboratorio.</span></li>
     <li><a href="sessions-es.html">Calendario</a><span>Cada bloque, pausa y fecha de entrega de los tres días.</span></li>
     <li><a href="setup-es.html">Guía de instalación</a><span>Claude Pro, GitHub, Vercel, VS Code y Claude Code, con un verificador y seis pruebas.</span></li>
+    <li><a href="survey-es.html">Encuesta de la clase 1</a><span>Tres minutos, anónima, abierta hasta el domingo 6 de diciembre.</span></li>
     <li><a href="slides/day1-es.html">Presentación del día 1</a><span>La presentación que se proyecta el domingo 29 de noviembre, en sí misma un archivo HTML.</span></li>
     <li><a href="rubric.html">Rúbrica (en inglés)</a><span>Cuatro criterios, cuatro niveles y cómo se aplican a cada componente evaluado.</span></li>
     <li><a href="security-checklist.html">Checklist de seguridad (en inglés)</a><span>Catorce revisiones que un gerente puede hacer a una app construida con IA.</span></li>

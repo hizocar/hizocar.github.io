@@ -1,0 +1,17 @@
+---
+title: "Encuesta de la clase 1"
+subtitle: "Tres minutos, anónima. Abierta hasta el domingo 6 de diciembre de 2026."
+lang: es
+toc: false
+include-after-body:
+  text: |
+    <script src="assets/survey.js"></script>
+---
+
+Tus respuestas dan forma al día 2. Lo más importante: cuéntanos con honestidad **hasta dónde llegaste**. Si no terminaste, eso es justo lo que necesitamos saber.
+
+La encuesta es **anónima**: no pide tu nombre ni tu correo. Las preguntas marcadas con * son obligatorias.
+
+```{=html}
+<div id="vc-survey" class="svy-root"><p class="svy-note">Cargando la encuesta…</p></div>
+```

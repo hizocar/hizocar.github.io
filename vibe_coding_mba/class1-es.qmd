@@ -545,6 +545,8 @@ Abre `http://localhost:3000/slides.html`. Corrige con un solo prompt la diaposit
 
 ## Antes del Día 2
 
+**Primero, la encuesta de la clase 1 (3 minutos, anónima, hasta el domingo 6 de diciembre).** Cuéntanos hasta dónde llegaste y qué cambiar: [responde la encuesta](survey-es.html).
+
 ```{=html}
 <div class="vc-lab">
 <p class="vc-lab-t">Ponte al día en casa (20 min)</p>

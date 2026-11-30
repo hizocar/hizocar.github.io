@@ -1,0 +1,17 @@
+---
+title: "Class 1 survey"
+subtitle: "Three minutes, anonymous. Open until Sunday 6 December 2026."
+lang: en
+toc: false
+include-after-body:
+  text: |
+    <script src="assets/survey.js"></script>
+---
+
+Your answers shape Day 2. Most important: tell us honestly **how far you got**. If you did not finish, that is exactly what we need to know.
+
+The survey is **anonymous**: it does not ask for your name or email. Questions marked with * are required.
+
+```{=html}
+<div id="vc-survey" class="svy-root"><p class="svy-note">Loading the survey…</p></div>
+```
