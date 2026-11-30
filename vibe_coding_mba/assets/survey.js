@@ -3,7 +3,7 @@
 (function () {
   "use strict";
   // URL of the deployed Apps Script web app (ends in /exec). Empty = the form waits.
-  const ENDPOINT = "";
+  const ENDPOINT = "https://script.google.com/macros/s/AKfycbwJizTLBAj7hOBKXYOKMdxNypEGvcrwRKpTfQeRHHsNFANwO78UJ72e2v7pc2B9VGD1Dw/exec";
   const CLOSES = new Date("2026-12-06T23:59:59-03:00");
   const DONE_KEY = "vc-survey-class1-done";
 
