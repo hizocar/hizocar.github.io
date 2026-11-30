@@ -70,7 +70,9 @@ function sheet() {
 
 function bookings(sh) {
   const v = sh.getDataRange().getValues().slice(1);
-  return v.filter((r) => r[1]).map((r) => ({ slot: String(r[1]), subject: r[3], group: r[4] }));
+  // Sheets turns a text like 2026-12-03T18:15 into a date; read both forms back as the slot id.
+  const id = (x) => (x instanceof Date ? Utilities.formatDate(x, "GMT-3", "yyyy-MM-dd'T'HH:mm") : String(x).replace(/^'/, ""));
+  return v.filter((r) => r[1]).map((r) => ({ slot: id(r[1]), subject: r[3], group: r[4] }));
 }
 
 // GET: bloques con su estado (libre / reservado / pasado). No expone nombres ni correos.
@@ -118,7 +120,7 @@ function doPost(e) {
       });
       eventId = ev.getId();
     }
-    sh.appendRow([new Date(), slot.id, start, subject, group, email, eventId]);
+    sh.appendRow([new Date(), "'" + slot.id, start, subject, group, email, eventId]); // apostrophe keeps it as text
 
     if (SEND_EMAIL) {
       MailApp.sendEmail({
